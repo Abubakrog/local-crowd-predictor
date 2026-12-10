@@ -1,6 +1,6 @@
-# Gardi: Local Train Crowd Predictor
+# RailEase: Local Train Crowd Predictor
 
-How packed is your next Mumbai local? Enter where you're starting, where you're going and when. Gardi lists the next trains with a crowd level from 1 to 5 (1 = empty, 5 = can't board) for the front, middle and back of each train, and for the general, ladies and first-class coaches. Live reports from commuters keep the predictions up to date.
+How packed is your next Mumbai local? Enter where you're starting, where you're going and when. RailEase lists the next trains with a crowd level from 1 to 5 (1 = empty, 5 = can't board) for the front, middle and back of each train, and for the general, ladies and first-class coaches. Live reports from commuters keep the predictions up to date.
 
 Covers the whole suburban network on the **real timetable**: Western (Churchgate to Dahanu Road), Central Main (CSMT to Kasara and Khopoli), Harbour, Trans-Harbour and the Port line. That's 3,120 trains and 124 stations.
 

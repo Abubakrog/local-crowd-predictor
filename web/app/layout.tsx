@@ -4,11 +4,11 @@ import BottomNav from "@/components/BottomNav";
 import ServiceWorker from "@/components/ServiceWorker";
 
 export const metadata: Metadata = {
-  title: "Gardi: local train crowd predictor",
+  title: "RailEase: local train crowd predictor",
   description: "How packed is your next Mumbai local? Crowd levels for every train and coach, kept fresh by commuters.",
   manifest: "/manifest.webmanifest",
   icons: { icon: "/icon.svg", apple: "/icon-192.png" },
-  appleWebApp: { capable: true, title: "Gardi", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: "RailEase", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {

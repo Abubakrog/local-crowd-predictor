@@ -130,7 +130,7 @@ export default function MePage() {
           </ul>
         )}
         <p className="mt-2 text-xs text-muted">
-          Reminders come 10 minutes before on weekdays, with the best train to take, while Gardi is open in a tab or on
+          Reminders come 10 minutes before on weekdays, with the best train to take, while RailEase is open in a tab or on
           your home screen.
         </p>
       </section>

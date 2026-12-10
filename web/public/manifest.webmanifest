@@ -1,6 +1,6 @@
 {
-  "name": "Gardi: local train crowd predictor",
-  "short_name": "Gardi",
+  "name": "RailEase: local train crowd predictor",
+  "short_name": "RailEase",
   "description": "How packed is your next Mumbai local?",
   "start_url": "/",
   "display": "standalone",

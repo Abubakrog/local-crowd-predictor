@@ -189,7 +189,7 @@ export default function Home() {
     <main className="px-4 pt-[calc(1rem+env(safe-area-inset-top))]">
       <header className="mb-4 flex items-end justify-between">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight">Gardi</h1>
+          <h1 className="text-2xl font-bold tracking-tight">RailEase</h1>
           <p className="text-sm text-muted">{t("tagline")}</p>
         </div>
         <span className="rounded bg-board px-2 py-1 font-mono text-[11px] font-bold">MUMBAI LOCALS</span>

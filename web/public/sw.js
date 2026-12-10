@@ -1,7 +1,7 @@
 // Offline support: the app shell is cached, and the last API answers are kept so a commuter
 // in a dead zone still sees the last predictions they loaded.
-const SHELL = "gardi-shell-v3";
-const DATA = "gardi-data-v2";
+const SHELL = "railease-shell-v3";
+const DATA = "railease-data-v2";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => c.addAll(["/", "/board", "/map", "/heatmap", "/me", "/manifest.webmanifest", "/icon-192.png"])));
