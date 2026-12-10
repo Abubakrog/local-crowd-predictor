@@ -1,0 +1,39 @@
+{
+  "dataset_name": "Mumbai Central Railway Suburban Train Timetable",
+  "dataset_id": "Urbionic Dataset #002B",
+  "dataset_version": "1.0.0",
+  "operator": "Central Railway (Indian Railways \u2014 Mumbai Division)",
+  "geography": "Mumbai Metropolitan Region (Central Main, Harbour, Trans-Harbour, Port Line)",
+  "mode": "Suburban Rail",
+  "primary_source": "Central Railway Official Mumbai Suburban Public Time Tables (Main Line ML'24, Harbour Revised 2026-05-01, Trans-Harbour 2024-01-13, Port Line 2025-12-15)",
+  "source_portal_url": "https://cr.indianrailways.gov.in/offerings/schemes-and-services/preview/1122",
+  "source_archive_portal_url": "https://oldcr.indianrailways.gov.in/view_section.jsp?lang=0&id=0,5,2360",
+  "station_master_reference": "Urbionic Dataset #001 \u2014 Mumbai Suburban Railway Stations (canonical non-overlapping MSR038\u2013MSR124 for CR corridors + MSR011\u2013MSR019 for 9 shared WR/Harbour physical stations)",
+  "extracted_on": "2026-12-01",
+  "corridor_effective_dates": {
+    "Central Main": "2024-10-05",
+    "Central Main AC Supplement": "2025-04-16",
+    "Central Main 15-Car Supplement": "2026-08-15",
+    "Harbour": "2026-05-01",
+    "Harbour AC Supplement": "2026-05-01",
+    "Trans-Harbour": "2024-01-13",
+    "Port Line": "2025-12-15"
+  },
+  "reconciliation_summary": {
+    "extracted_on": "2026-12-01",
+    "origin_records_audited": 1818,
+    "harbour_thb_crossref_columns_deduplicated": 74,
+    "harbour_vadala_through_services_stitched": 18,
+    "ac_main_crossref_matched": "80/80",
+    "ac_harbour_crossref_matched": "28/28",
+    "main_15car_crossref_matched": "51/54",
+    "up_main_merged_columns_split": 1
+  },
+  "known_limitations": [
+    "Represents scheduled public timetable timings across official Central Railway corridor PDFs, not real-time operations.",
+    "Different Central Railway corridors carry distinct official effective dates as published on Central Railway's Mumbai Suburban portal (recorded per row in timetable_effective_from).",
+    "Single printed en-route timestamps populate departure_time only; arrival_time and halt_minutes are left NULL unless separate arrival and departure timestamps are explicitly printed (such as Vadala Road reversal on Panvel<->Goregaon through-services).",
+    "Fast/Slow labels are not inferred in service_type (analysts can compare stops_count vs stations_in_span_count).",
+    "Unannotated service_days values are left NULL rather than assumed Daily."
+  ]
+}

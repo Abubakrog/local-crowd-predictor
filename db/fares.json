@@ -1,0 +1,10 @@
+{
+  "_note": "Single-journey fare slabs for Mumbai suburban trains. Left empty on purpose: fill each list with [max_km, fare_in_rupees] pairs copied from the official Western/Central Railway fare table, then restart the API. Until then the app shows distance and a link to UTS instead of a fare.",
+  "source": null,
+  "effective_from": null,
+  "slabs": {
+    "second": [],
+    "first": [],
+    "ac": []
+  }
+}

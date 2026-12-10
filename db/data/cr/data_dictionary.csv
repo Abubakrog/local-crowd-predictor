@@ -1,0 +1,65 @@
+column_name,dataset_file,data_type,description,example,nullable,source
+train_id,trains.csv,string,Unique dataset-level primary key for each scheduled Central Railway suburban service (CR_2026_<CORR>_<DIR>_NNNN),CR_2026_ML_DN_0001,False,Generated primary key
+train_number,trains.csv,string,Exact 5-digit (+ optional suffix) train number verbatim as printed in official Central Railway PTT PDF,96301,False,Central Railway Official PTT PDF
+train_code,trains.csv,string,"Official Central Railway short route/destination code printed below train number (e.g., A 1, PL 5, TPL 1, UBR 1)",A 1,True,Central Railway Official PTT PDF
+corridor,trains.csv,string,"Official Central Railway suburban corridor (Central Main, Harbour, Trans-Harbour, Port Line)",Central Main,False,Central Railway Official PTT PDF
+direction,trains.csv,string,Travel direction (Down = outbound from CSMT/Thane/Nerul; Up = inbound toward CSMT/Thane/Nerul; Through = Panvel<->Goregaon reversing at Vadala Road),Down,False,Central Railway Official PTT PDF
+origin_station_id,trains.csv,string,Canonical Urbionic Mumbai Atlas station_id (Dataset #001) of first scheduled stop,MSR038,False,Urbionic Dataset #001
+origin_station_code,trains.csv,string,Official CRIS station code of originating station,CSMT,False,Urbionic Dataset #001
+origin_station,trains.csv,string,Canonical station name of originating station,Chhatrapati Shivaji Maharaj Terminus,False,Urbionic Dataset #001
+destination_station_id,trains.csv,string,Canonical Urbionic Mumbai Atlas station_id (Dataset #001) of final scheduled stop,MSR077,False,Urbionic Dataset #001
+destination_station_code,trains.csv,string,Official CRIS station code of terminating station,ABH,False,Urbionic Dataset #001
+destination_station,trains.csv,string,Canonical station name of terminating station,Ambernath,False,Urbionic Dataset #001
+service_type,trains.csv,string,Explicitly printed EMU service category (Suburban EMU or AC EMU; no inferred Fast/Slow),Suburban EMU,False,Central Railway Official PTT PDF
+coach_type,trains.csv,string,"Explicit rolling stock air-conditioning class (Non-AC, AC, or AC (Mon-Fri) / Non-AC (Sat-Sun-Hol) for AC# services)",Non-AC,False,Central Railway Official PTT PDF
+coach_count,trains.csv,integer,Explicitly printed coach formation (15 when marked 15 C or listed in official 15-Car PTT; NULL when unprinted),15,True,Central Railway Official PTT PDF
+service_days,trains.csv,string,"Explicitly printed operating day restriction (X -> NOT ON SUN & HOLIDAY; XX -> NOT ON SAT, SUN & HOLIDAY; NULL when unannotated — never inferred as Daily)",NOT ON SUN & HOLIDAY,True,Central Railway Official PTT PDF
+stops_count,trains.csv,integer,Factual count of scheduled passenger station stops emitted for this train_id in stop_times.csv,29,False,Counted from stop_times.csv
+stations_in_span_count,trains.csv,integer,Total physical corridor stations between origin and destination inclusive (stops_count == stations_in_span_count indicates all-stop run without inferring Fast/Slow),29,False,Derived from corridor topology
+notes,trains.csv,string,Semicolon-separated verbatim operational annotations for this train,Ladies 3-coach reserve ($); NOT ON SUN & HOLIDAY (X),True,Central Railway Official PTT PDF
+source,trains.csv,string,Authoritative railway operator (Central Railway),Central Railway,False,Provenance metadata
+source_document,trains.csv,string,Exact raw official PDF filename(s) in data/raw/cr_official_2026/,cr_ptt_dn_main_2024-10-05.pdf,False,Provenance metadata
+source_page,trains.csv,integer,1-based page number in primary source PDF,1,False,Provenance metadata
+timetable_effective_from,trains.csv,date,Official effective date of the source corridor timetable (ISO-8601),2024-10-05,False,Central Railway Official PTT PDF
+data_extracted_on,trains.csv,date,Date pipeline extracted records from raw PDFs (ISO-8601),2026-12-01,False,Provenance metadata
+train_id,stop_times.csv,string,Foreign key referencing trains.csv,CR_2026_ML_DN_0001,False,Generated key
+train_number,stop_times.csv,string,Official printed CR train number,96301,False,Central Railway Official PTT PDF
+corridor,stop_times.csv,string,"Central Main, Harbour, Trans-Harbour, or Port Line",Central Main,False,Central Railway Official PTT PDF
+stop_sequence,stop_times.csv,integer,1..K sequential stop order along this train's journey,1,False,Derived from timetable order
+station_sequence,stop_times.csv,integer,1..K monotonic station order along this train's journey,1,False,Derived from corridor order
+station_id,stop_times.csv,string,Foreign key referencing stations.csv & Urbionic Dataset #001 (MSR011–MSR124),MSR038,False,Urbionic Dataset #001
+station_name,stop_times.csv,string,Canonical station name from Dataset #001,Chhatrapati Shivaji Maharaj Terminus,False,Urbionic Dataset #001
+station_code,stop_times.csv,string,Official CRIS station code,CSMT,False,Urbionic Dataset #001
+arrival_time,stop_times.csv,string,Scheduled arrival HH:MM (populated at terminal stop or Vadala Road reversal on PLGN/GNPL through-trains; NULL otherwise),01:30,True,Central Railway Official PTT PDF
+departure_time,stop_times.csv,string,Scheduled departure HH:MM (populated at origin and en-route stops; NULL at terminal stop),00:02,True,Central Railway Official PTT PDF
+halt_minutes,stop_times.csv,integer,"Explicit dwell minutes when separate arrival and departure timestamps are printed (e.g., Vadala Road reversal); NULL otherwise",4,True,Central Railway Official PTT PDF
+direction,stop_times.csv,string,"Down, Up, or Through",Down,False,Central Railway Official PTT PDF
+service_type,stop_times.csv,string,Explicit EMU service category from trains.csv,Suburban EMU,False,Central Railway Official PTT PDF
+coach_type,stop_times.csv,string,Explicit air-conditioning class from trains.csv,Non-AC,False,Central Railway Official PTT PDF
+notes,stop_times.csv,string,Stop-specific source anomaly note if applicable,,True,Validator / PDF audit
+source,stop_times.csv,string,Central Railway,Central Railway,False,Provenance metadata
+source_document,stop_times.csv,string,Exact raw PDF filename from which this stop timestamp was extracted,cr_ptt_dn_main_2024-10-05.pdf,False,Provenance metadata
+source_page,stop_times.csv,integer,Exact 1-based page number in source_document where this stop timestamp appears,1,False,Provenance metadata
+timetable_effective_from,stop_times.csv,date,Official timetable effective date for this stop's source document,2024-10-05,False,Central Railway Official PTT PDF
+station_id,stations.csv,string,Canonical non-overlapping Urbionic Atlas primary key from Dataset #001 (MSR038–MSR124 for CR corridors; MSR011–MSR019 for 9 shared WR/Harbour corridor stations),MSR038,False,Urbionic Dataset #001
+station_code,stations.csv,string,Official CRIS station code,CSMT,False,Urbionic Dataset #001
+station_name,stations.csv,string,Canonical station name from Dataset #001,Chhatrapati Shivaji Maharaj Terminus,False,Urbionic Dataset #001
+canonical_station_name,stations.csv,string,Standardized English station name,Chhatrapati Shivaji Maharaj Terminus,False,Urbionic Dataset #001
+pdf_station_labels,stations.csv,string,Exact station label spellings observed in official CR PTT PDFs,CSMT; Mumbai CSMT,False,Central Railway Official PTT PDF
+latitude,stations.csv,float,WGS84 decimal latitude from Dataset #001,18.939821,False,Urbionic Dataset #001
+longitude,stations.csv,float,WGS84 decimal longitude from Dataset #001,72.835468,False,Urbionic Dataset #001
+platform_count,stations.csv,integer,Active passenger platform count from Dataset #001,18,False,Urbionic Dataset #001
+primary_corridor,stations.csv,string,Primary Dataset #001 corridor assignment for this physical station,Central,False,Urbionic Dataset #001
+corridors_served,stations.csv,string,Semicolon-separated list of CR suburban corridors serving this station in Dataset #002B,Central Main; Harbour,False,Derived from stop_times.csv
+is_interchange,stations.csv,boolean,True if this physical station serves multiple corridors or is shared with Western Railway,True,False,Derived from Dataset #001 + stop_times.csv
+interchange_note,stations.csv,string,Explicit explanation of multi-corridor or WR/CR shared-station identity,Shared WR/CR Harbour corridor (canonical Dataset #001 ID preserved),True,Atlas station-ID reconciliation
+train_id,service_notes.csv,string,Foreign key referencing trains.csv,CR_2026_ML_DN_0001,False,Generated key
+train_number,service_notes.csv,string,Official printed CR train number,96301,False,Central Railway Official PTT PDF
+station_name,service_notes.csv,string,Station name if note applies to a specific stop; NULL for train-level notes,Vadala Road,True,Urbionic Dataset #001
+station_code,service_notes.csv,string,CRIS station code if station-specific; NULL for train-level notes,VDLR,True,Urbionic Dataset #001
+note_type,service_notes.csv,string,"Structured category of the annotation, reconciliation, or source anomaly",service_days_restriction,False,Parser classification
+note_text,service_notes.csv,string,Verbatim or minimally normalized annotation text from official CR PDF,NOT ON SUN & HOLIDAY (marked 'X'),False,Central Railway Official PTT PDF
+source,service_notes.csv,string,Central Railway,Central Railway,False,Provenance metadata
+source_document,service_notes.csv,string,Exact source PDF filename,cr_ptt_dn_main_2024-10-05.pdf,False,Provenance metadata
+source_page,service_notes.csv,integer,1-based page number in source PDF,1,False,Provenance metadata
+timetable_effective_from,service_notes.csv,date,Official timetable effective date of source_document,2024-10-05,False,Central Railway Official PTT PDF

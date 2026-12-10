@@ -1,0 +1,98 @@
+station_id,station_code,station_name,canonical_station_name,pdf_station_labels,latitude,longitude,platform_count,primary_corridor,corridors_served,is_interchange,interchange_note
+MSR011,MM,Mahim Junction,Mahim Junction,Mahim Jn,19.040663,72.846604,6,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR012,BA,Bandra,Bandra,Bandra,19.054979,72.840220,7,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR013,KHAR,Khar Road,Khar Road,Khar Road,19.068241,72.840041,6,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR014,STC,Santacruz,Santacruz,Santacruz,19.081522,72.841757,6,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR015,VLP,Vile Parle,Vile Parle,Vileparle,19.099910,72.844004,6,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR016,ADH,Andheri,Andheri,Andheri,19.119698,72.846420,9,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR017,JOS,Jogeshwari,Jogeshwari,Jogeshwari,19.141154,72.849421,6,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR018,RMAR,Ram Mandir,Ram Mandir,Ramnagar,19.151023,72.850147,4,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR019,GMN,Goregaon,Goregaon,Goregaon,19.164869,72.849549,7,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR022,BVI,Borivali,Borivali,BVI,19.229068,72.857363,10,Western,Harbour,True,Shared Western/Harbour corridor physical station (canonical Dataset #001 ID preserved; not duplicated)
+MSR038,CSMT,Chhatrapati Shivaji Maharaj Terminus,Chhatrapati Shivaji Maharaj Terminus,CSMT; Mumbai CSMT,18.940493,72.835786,18,Central,Central Main; Harbour,True,Multi-corridor Central Railway interchange (Central Main / Harbour)
+MSR039,MSD,Masjid,Masjid,Masjid,18.952295,72.838177,4,Central,Central Main; Harbour,True,Multi-corridor Central Railway interchange (Central Main / Harbour)
+MSR040,SNRD,Sandhurst Road,Sandhurst Road,Sandhurst Road; Sandhurst road,18.960924,72.839372,4,Central,Central Main; Harbour,True,Multi-corridor Central Railway interchange (Central Main / Harbour)
+MSR041,BY,Byculla,Byculla,Byculla,18.976622,72.832794,4,Central,Central Main,False,
+MSR042,CHG,Chinchpokli,Chinchpokli,Chinchpokli,18.987198,72.832672,2,Central,Central Main,False,
+MSR043,CRD,Currey Road,Currey Road,Currey Road; Currey road,18.993749,72.832856,2,Central,Central Main,False,
+MSR044,PR,Parel,Parel,Parel,19.009482,72.837661,5,Central,Central Main,False,
+MSR045,DR,Dadar (Central),Dadar (Central),Dadar,19.017376,72.843026,7,Central,Central Main,True,Central Main / Western Railway pedestrian interchange (Dadar Central <-> Dadar Western)
+MSR046,MTN,Matunga,Matunga,Matunga,19.027436,72.850147,4,Central,Central Main,False,
+MSR047,SION,Sion,Sion,Sion,19.046521,72.863283,4,Central,Central Main,False,
+MSR048,CLA,Kurla,Kurla,Kurla,19.065280,72.879380,8,Central,Central Main; Harbour,True,Multi-corridor Central Railway interchange (Central Main / Harbour)
+MSR049,VVH,Vidyavihar,Vidyavihar,Vidyavihar,19.079542,72.897117,2,Central,Central Main,False,
+MSR050,GC,Ghatkopar,Ghatkopar,Ghatkopar,19.085693,72.908367,4,Central,Central Main,False,
+MSR051,VK,Vikhroli,Vikhroli,Vikhroli,19.111480,72.928021,4,Central,Central Main,False,
+MSR052,KJMG,Kanjurmarg,Kanjurmarg,Kanjur Marg; Kanjur marg,19.128653,72.928039,2,Central,Central Main,False,
+MSR053,BND,Bhandup,Bhandup,Bhandup,19.142757,72.937654,4,Central,Central Main,False,
+MSR054,NHU,Nahur,Nahur,Nahur,19.154640,72.946652,2,Central,Central Main,False,
+MSR055,MLND,Mulund,Mulund,Mulund,19.172137,72.956697,4,Central,Central Main,False,
+MSR056,TNA,Thane,Thane,TNA; Thane,19.186483,72.975766,10,Central,Central Main; Trans-Harbour,True,Multi-corridor Central Railway interchange (Central Main / Trans-Harbour)
+MSR057,KLVA,Kalwa,Kalwa,Kalva,19.195224,72.996333,4,Central,Central Main,False,
+MSR058,MBQ,Mumbra,Mumbra,Mumbra,19.189943,73.023075,4,Central,Central Main,False,
+MSR059,DIVA,Diva Junction,Diva Junction,Diva; Diwa,19.188756,73.041417,8,Central,Central Main,True,
+MSR060,KOPR,Kopar,Kopar,Kopar,19.212423,73.078865,4,Central,Central Main,False,
+MSR061,DI,Dombivli,Dombivli,Dombivli,19.218049,73.086135,5,Central,Central Main,False,
+MSR062,THK,Thakurli,Thakurli,Thakurli,19.226281,73.098017,2,Central,Central Main,False,
+MSR063,KYN,Kalyan Junction,Kalyan Junction,Kalyan,19.235822,73.130810,8,Central,Central Main,True,
+MSR064,SHAD,Shahad,Shahad,Shahad,19.243584,73.158075,2,Central,Central Main,False,
+MSR065,ABY,Ambivli,Ambivli,Ambivli,19.268291,73.172246,2,Central,Central Main,False,
+MSR066,TLA,Titwala,Titwala,Titwala,19.296383,73.203066,3,Central,Central Main,False,
+MSR067,KDV,Khadavli,Khadavli,Khadavli,19.356724,73.219037,2,Central,Central Main,False,
+MSR068,VSD,Vasind,Vasind,Vasind,19.406509,73.267468,2,Central,Central Main,False,
+MSR069,ASO,Asangaon,Asangaon,Asangaon,19.439747,73.308012,2,Central,Central Main,False,
+MSR070,ATG,Atgaon,Atgaon,Atgaon,19.503542,73.328257,2,Central,Central Main,False,
+MSR071,THS,Thansit,Thansit,Thansit,19.550337,73.352240,2,Central,Central Main,False,
+MSR072,KE,Khardi,Khardi,Khardi,19.580216,73.393825,2,Central,Central Main,False,
+MSR073,OMB,Umbermali,Umbermali,Umbermali; Umbermalli,19.628367,73.422953,2,Central,Central Main,False,
+MSR074,KSRA,Kasara,Kasara,Kasara,19.648232,73.473589,4,Central,Central Main,False,
+MSR075,VLDI,Vitthalwadi,Vitthalwadi,Vithalwadi,19.228420,73.149108,2,Central,Central Main,False,
+MSR076,ULNR,Ulhasnagar,Ulhasnagar,Ulhas Nagar; Ulhas nagar,19.217880,73.163078,2,Central,Central Main,False,
+MSR077,ABH,Ambernath,Ambernath,Ambernath,19.210061,73.184688,3,Central,Central Main,False,
+MSR078,BUD,Badlapur,Badlapur,Badlapur,19.166624,73.238906,3,Central,Central Main,False,
+MSR079,VGI,Vangani,Vangani,Vangani,19.094332,73.300895,2,Central,Central Main,False,
+MSR080,SHLU,Shelu,Shelu,Shelu,19.063516,73.317926,2,Central,Central Main,False,
+MSR081,NRL,Neral Junction,Neral Junction,Neral,19.027431,73.318437,3,Central,Central Main,False,
+MSR082,BVS,Bhivpuri Road,Bhivpuri Road,Bhivpuri Road; Bhivpuri road,18.970549,73.331437,2,Central,Central Main,False,
+MSR083,KJT,Karjat,Karjat,Karjat,18.909965,73.320963,4,Central,Central Main,False,
+MSR084,PDI,Palasdari,Palasdari,Palasdhari,18.884354,73.320813,2,Central,Central Main,False,
+MSR085,KLY,Kelavli,Kelavli,Kelavli,18.844545,73.318912,1,Central,Central Main,False,
+MSR086,DLV,Dolavli,Dolavli,Dolavli,18.833163,73.320344,1,Central,Central Main,False,
+MSR087,LWJ,Lowjee,Lowjee,Lowjee,18.809571,73.335185,1,Central,Central Main,False,
+MSR088,KHPI,Khopoli,Khopoli,Khopoli,18.788473,73.346071,2,Central,Central Main,False,
+MSR089,DKRD,Dockyard Road,Dockyard Road,Dockyard Road,18.967477,72.844548,2,Harbour,Harbour,False,
+MSR090,RRD,Reay Road,Reay Road,Reay Road,18.977551,72.844101,2,Harbour,Harbour,False,
+MSR091,CTGN,Cotton Green,Cotton Green,Cotton Green,18.987187,72.843896,2,Harbour,Harbour,False,
+MSR092,SVE,Sewri,Sewri,Sewri,18.998780,72.854422,2,Harbour,Harbour,False,
+MSR093,VDLR,Vadala Road,Vadala Road,Vadala Road,19.016136,72.858913,4,Harbour,Harbour,True,
+MSR094,KCE,King's Circle,King's Circle,King's Circle,19.031682,72.857737,2,Harbour,Harbour,False,
+MSR095,GTBN,Guru Tegh Bahadur Nagar,Guru Tegh Bahadur Nagar,GTB Nagar,19.038005,72.864345,2,Harbour,Harbour,False,
+MSR096,CHF,Chunabhatti,Chunabhatti,Chunabhatti,19.051770,72.869097,2,Harbour,Harbour,False,
+MSR097,TKNG,Tilak Nagar,Tilak Nagar,Tilaknagar,19.065786,72.890470,2,Harbour,Harbour,False,
+MSR098,CMBR,Chembur,Chembur,Chembur,19.062632,72.901140,2,Harbour,Harbour,False,
+MSR099,GV,Govandi,Govandi,Govandi,19.055369,72.915070,2,Harbour,Harbour,False,
+MSR100,MNKD,Mankhurd,Mankhurd,Mankhurd,19.048209,72.931714,2,Harbour,Harbour,False,
+MSR101,VSH,Vashi,Vashi,VSH; Vashi,19.063291,72.998762,4,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR102,SNCR,Sanpada,Sanpada,SNPD; Sanpada,19.065986,73.009533,4,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR103,JNJ,Juinagar,Juinagar,JNJ; Juinagar,19.055865,73.018249,6,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR104,NEU,Nerul,Nerul,NERUL; NEU; Nerul,19.033580,73.018158,6,Harbour,Harbour; Port Line; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Port Line / Trans-Harbour)
+MSR105,SWDK,Seawoods-Darave-Karave,Seawoods-Darave-Karave,SEAWOODS DARAVE KARAVE; SWDV; Seawood Darave Karave; Seawoods Darave Karave,19.021819,73.019159,4,Harbour,Harbour; Port Line; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Port Line / Trans-Harbour)
+MSR106,BEPR,CBD Belapur,CBD Belapur,BELAPUR; BEPR; Belapur CBD,19.019008,73.039130,4,Harbour,Harbour; Port Line; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Port Line / Trans-Harbour)
+MSR107,KHAG,Kharghar,Kharghar,KHAG; Kharghar,19.025841,73.059300,4,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR108,MANR,Mansarovar,Mansarovar,MANR; Mansarovar,19.016317,73.080883,2,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR109,KNDS,Khandeshwar,Khandeshwar,KNDS; Khandeshwar,19.007756,73.095087,2,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR110,PNVL,Panvel,Panvel,PNVL; Panvel,18.989424,73.122695,7,Harbour,Harbour; Trans-Harbour,True,Multi-corridor Central Railway interchange (Harbour / Trans-Harbour)
+MSR111,DIGH,Digha Gaon,Digha Gaon,DIGH,19.180776,72.994430,2,Trans-Harbour,Trans-Harbour,False,
+MSR112,AIRL,Airoli,Airoli,AIRL,19.158523,72.999402,2,Trans-Harbour,Trans-Harbour,False,
+MSR113,RABE,Rabale,Rabale,RABE,19.136636,73.002782,2,Trans-Harbour,Trans-Harbour,False,
+MSR114,GNSL,Ghansoli,Ghansoli,GNSL,19.116311,73.007020,2,Trans-Harbour,Trans-Harbour,False,
+MSR115,KPHN,Kopar Khairane,Kopar Khairane,KPHN,19.103245,73.011311,2,Trans-Harbour,Trans-Harbour,False,
+MSR116,TUH,Turbhe,Turbhe,TUH,19.076145,73.017699,4,Trans-Harbour,Trans-Harbour,False,
+MSR117,TRGR,Targhar,Targhar,TARGHAR,18.989942,73.034331,2,Nerul-Uran,Port Line,False,
+MSR118,BMDR,Bamandongri,Bamandongri,BAMANDONGRI,18.975170,73.024404,2,Nerul-Uran,Port Line,False,
+MSR119,KARP,Kharkopar,Kharkopar,KHARKOPAR,18.959894,73.014132,2,Nerul-Uran,Port Line,False,
+MSR120,GAVN,Gavhan,Gavhan,GAVHAN,18.935252,73.022235,2,Nerul-Uran,Port Line,False,
+MSR121,SEMK,Shematikhar,Shematikhar,SHEMATIKHAR,18.909200,73.015800,2,Nerul-Uran,Port Line,False,
+MSR122,NESA,Nhava Sheva,Nhava Sheva,NHAVE SHEVA,18.898061,72.987797,2,Nerul-Uran,Port Line,False,
+MSR123,DRGI,Dronagiri,Dronagiri,DRONAGIRI,18.881333,72.964731,2,Nerul-Uran,Port Line,False,
+MSR124,URAN,Uran,Uran,URAN,18.878419,72.952500,2,Nerul-Uran,Port Line,False,

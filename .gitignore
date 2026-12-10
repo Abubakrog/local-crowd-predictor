@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+db/*.sqlite3*
+ml/models/
+.pytest_cache/
+web/node_modules/
+web/.next/
+.env
+.claude/settings.local.json
+web/.env*
+*.tsbuildinfo

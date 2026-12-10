@@ -1,0 +1,23 @@
+{
+  "dataset_name": "Mumbai Western Railway Suburban Train Timetable",
+  "dataset_id": "Urbionic Dataset #002A",
+  "dataset_version": "1.0.1",
+  "timetable_edition": "SWTT-78",
+  "timetable_effective_from": "2026-05-01",
+  "operator": "Western Railway (Indian Railways)",
+  "geography": "Mumbai Metropolitan Region (Churchgate to Dahanu Road)",
+  "mode": "Suburban Rail",
+  "primary_source": "Western Railway Official Suburban Public Time Table (SWTT-78)",
+  "source_url": "https://wr.indianrailways.gov.in/offerings/custom/Mumbai%20Suburban/preview/523",
+  "station_master_reference": "Urbionic Dataset #001 \u2014 Mumbai Suburban Railway Stations (MSR001\u2013MSR037)",
+  "extracted_on": "2026-11-30",
+  "methodology": "Coordinate-aligned PDF extraction (pdfplumber) with strict non-imputation rules, stop-level page provenance, standalone AC EMU cross-validation, and official two-document Dahanu Road service reconciliation.",
+  "known_limitations": [
+    "Represents scheduled timetable timings (SWTT-78 w.e.f. 2026-05-01), not real-time train operations.",
+    "Western Railway PDFs print a single timestamp per en-route stop; arrival_time and halt_minutes are left NULL rather than fabricated.",
+    "Fast/Slow labels are not printed in the official PDF text and are therefore not inferred in service_type (analysts can compare stops_count vs stations_in_span_count).",
+    "Unannotated service_days columns are left NULL rather than assumed Daily.",
+    "Documented source-PDF anomalies (unformatted float 0.6715 on 90534 at Prabhadevi omitted without imputation, non-monotonic 09:26 on 90280 at Mira Road preserved verbatim, duplicate printed header 92218 on UP Pages 23 & 28 disambiguated via train_id, and six 12-CAR Virar boundary placeholders reconciled to 15-CAR Virar-Dahanu schedules) are logged transparently in service_notes.csv and validation_report.md."
+  ],
+  "ac_cross_validation_matches": 145
+}

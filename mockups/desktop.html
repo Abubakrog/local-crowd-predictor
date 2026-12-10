@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gardi desktop mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4f1ea;--card:#fffefb;--sunk:#f6f3ec;--line:#e9e3d7;--line2:#ddd6c8;
+    --ink:#1c1b18;--ink2:#46433d;--muted:#857f74;--faint:#aaa498;
+    --l1:#2d8a57;--l1t:#e6f3ea;--l2:#5e8f22;--l2t:#eef4e0;--l3:#a87c06;--l3t:#faf0d3;--l4:#c95b17;--l4t:#fbe8da;--l5:#bb2d26;--l5t:#f9e0dc;
+    --wr:#c2410c;--blue:#2457c5;--ladies:#c0306e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,"Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink);width:1440px;height:900px;overflow:hidden;font-size:14px;-webkit-font-smoothing:antialiased}
+  .mono{font-family:"JetBrains Mono",Consolas,monospace}
+  .num{font-variant-numeric:tabular-nums}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px}
+  .eyebrow{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .muted{color:var(--muted)}
+  .row{display:flex;align-items:center}
+  .tag{font:700 10px/1 "JetBrains Mono",monospace;color:#fff;padding:3px 5px;border-radius:4px;background:var(--wr)}
+  .kind{font:700 10px/1 "JetBrains Mono",monospace;padding:2px 5px;border-radius:4px;border:1.5px solid var(--ink)}
+  .kind.f{background:var(--ink);color:#fff}
+  .live{width:7px;height:7px;border-radius:50%;background:var(--l1);box-shadow:0 0 0 3px #2d8a5726;display:inline-block}
+
+  header{height:60px;display:flex;align-items:center;padding:0 32px;background:var(--card);border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:10px;width:312px}
+  .mark{width:30px;height:30px;border-radius:9px;background:var(--ink);display:grid;place-items:center}
+  .brand b{font-size:20px;font-weight:800;letter-spacing:-.03em}
+  .brand small{font:700 9.5px/1 "JetBrains Mono",monospace;background:#ffd84a;color:#3d3200;padding:4px 6px;border-radius:5px;letter-spacing:.04em}
+  nav{display:flex;gap:2px;margin-left:24px}
+  nav a{padding:8px 14px;border-radius:10px;font-weight:500;color:var(--muted);font-size:14px}
+  nav a.on{background:var(--sunk);color:var(--ink);font-weight:600}
+  .status{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:13px;color:var(--muted)}
+  .pill{display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+  .avatar{width:32px;height:32px;border-radius:50%;background:var(--sunk);border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:12px;color:var(--ink2)}
+
+  main{display:grid;grid-template-columns:312px minmax(0,1fr) 392px;gap:24px;padding:24px 32px;height:840px}
+  .col{display:flex;flex-direction:column;gap:16px;min-height:0}
+
+  .route{position:relative;background:var(--sunk);border-radius:14px;padding:4px 14px}
+  .stop{display:flex;align-items:center;gap:12px;height:52px}
+  .stop + .stop{border-top:1px solid var(--line)}
+  .pin{width:10px;height:10px;border-radius:50%;border:2.5px solid var(--ink);background:var(--card)}
+  .pin.to{background:var(--ink)}
+  .stop label{font-size:11px;color:var(--muted);display:block;margin-bottom:1px}
+  .stop b{font-size:16px;font-weight:600}
+  .swap{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--card);border:1px solid var(--line2);display:grid;place-items:center}
+  .seg{display:flex;background:var(--sunk);border-radius:11px;padding:3px}
+  .seg span{flex:1;text-align:center;padding:7px 0;font-size:13px;font-weight:500;color:var(--muted);border-radius:8px}
+  .seg span.on{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 1px 2px #1c1b1814,0 0 0 1px var(--line)}
+  .input{display:flex;align-items:center;justify-content:space-between;background:var(--sunk);border-radius:11px;padding:0 12px;height:40px}
+  .chips{display:flex;gap:6px}
+  .chip{white-space:nowrap;padding:6px 11px;border-radius:99px;font-size:12.5px;font-weight:500;color:var(--ink2);border:1px solid var(--line2)}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+  .lvl{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;font-weight:700}
+  .meter{display:flex;gap:2px}
+  .meter i{width:12px;height:4px;border-radius:2px;background:var(--line)}
+
+  .trip{display:grid;grid-template-columns:92px minmax(0,1fr) auto;column-gap:16px;row-gap:11px;align-items:center;padding:15px 24px;border-bottom:1px solid var(--line);position:relative}
+  .trip>:nth-child(1){grid-row:1/3;align-self:start;padding-top:2px}
+  .trip>:nth-child(3){grid-column:2/4;grid-row:2}
+  .trip>:nth-child(4){grid-column:3;grid-row:1}
+  .trip.sel{background:#fffaf0}
+  .trip.sel::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:0 3px 3px 0;background:var(--ink)}
+  .t{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1}
+  .t small{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:2px}
+  .was{font-size:12px;color:var(--faint);text-decoration:line-through;margin-top:5px}
+  .note{font-size:12px;font-weight:600;margin-top:5px}
+  .dest{font:700 13px/1 "JetBrains Mono",monospace;letter-spacing:.02em}
+  .meta{font-size:12.5px;color:var(--muted);margin-top:7px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+  .ok{color:var(--l1);font-weight:600}
+  .late{color:var(--l5);font-weight:600}
+  .secs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:100%}
+  .sec{border-radius:8px;padding:5px 10px;display:flex;justify-content:space-between;align-items:center}
+  .sec span{font-size:11.5px;font-weight:600;opacity:.9}
+  .sec b{font-size:14px;font-weight:700}
+  .sec.best{box-shadow:inset 0 0 0 1.5px currentColor}
+  .overall{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+  .overall .lvl{height:30px;padding:0 10px;font-size:13px;gap:7px}
+  .overall .lvl b{font-size:17px}
+
+  h3{font-size:15px;font-weight:700;letter-spacing:-.01em}
+  .coaches{display:flex;gap:3px;margin-top:10px}
+  .coach{flex:1;height:50px;border-radius:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;position:relative}
+  .coach span{font-size:9px;font-weight:700;opacity:.8}
+  .coach b{font-size:15px;font-weight:700}
+  .coach.first{border-radius:14px 5px 5px 14px}
+  .coach.last{border-radius:5px 14px 14px 5px}
+  .coach.lad::after{content:"";position:absolute;left:4px;right:4px;bottom:3px;height:2px;border-radius:2px;background:var(--ladies)}
+  .coach.pick{box-shadow:0 0 0 2px var(--ink)}
+  .ends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:8px}
+  .tip{display:flex;gap:10px;align-items:flex-start;background:var(--sunk);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:12.5px;color:var(--ink2);line-height:1.45}
+
+  .chart{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:118px;margin-top:14px;padding-bottom:1px;border-bottom:1px solid var(--line)}
+  .bar{border-radius:6px 6px 2px 2px;display:flex;justify-content:center;padding-top:5px;font-size:11px;font-weight:700;color:#fff}
+  .xl{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:6px}
+  .xl span{text-align:center;font:500 10px/1.2 "JetBrains Mono",monospace;color:var(--muted)}
+
+  .rep{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+  .rep div{border-radius:11px;padding:9px 0 8px;text-align:center}
+  .rep b{display:block;font-size:18px;font-weight:700}
+  .rep span{font-size:10px;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd84a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4"/><circle cx="9" cy="14" r=".6" fill="#ffd84a"/><circle cx="15" cy="14" r=".6" fill="#ffd84a"/></svg></div>
+    <b>Gardi</b><small>MUMBAI LOCALS</small>
+  </div>
+  <nav><a class="on">Trains</a><a>Live board</a><a>Line heatmap</a><a>Report</a></nav>
+  <div class="status">
+    <div class="pill"><span class="live"></span><span><b style="color:var(--ink);font-weight:600">Live</b> · RailRadar · updated 40s ago</span></div>
+    <span class="num" style="color:var(--ink2);font-weight:500">Thu 10 Dec · 8:24 am</span>
+    <div class="avatar">AB</div>
+  </div>
+</header>
+
+<main>
+  <!-- LEFT -->
+  <section class="col">
+    <div class="card" style="padding:20px;display:flex;flex-direction:column;gap:12px">
+      <div class="route">
+        <div class="stop"><span class="pin"></span><div><label>From</label><b>Borivali</b></div></div>
+        <div class="stop"><span class="pin to"></span><div><label>To</label><b>Churchgate</b></div></div>
+        <div class="swap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1c1b18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/></svg></div>
+      </div>
+      <div class="row" style="gap:8px">
+        <div class="seg" style="width:150px;flex:none"><span class="on">Leave</span><span>Arrive</span></div>
+        <div class="input" style="flex:1"><span><span class="muted" style="font-size:12.5px">Today</span> <b class="mono num" style="font-size:15px;margin-left:4px">08:30</b></span><span style="font-size:12.5px;font-weight:600;color:var(--blue)">Now</span></div>
+      </div>
+      <div class="chips"><span class="chip on">All trains</span><span class="chip">Fast</span><span class="chip">Slow</span><span class="chip">Raining</span></div>
+    </div>
+
+    <div class="card" style="padding:18px 20px;background:var(--ink);border-color:var(--ink);color:#f4f1ea">
+      <div class="row" style="gap:8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffd84a" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span style="font-size:12px;font-weight:600;color:#ffd84a">Best time to leave</span></div>
+      <p style="margin-top:9px;font-size:14.5px;line-height:1.5;color:#e9e5dc">Take the <b style="color:#fff">8:44 slow</b>, 14 min later. It's about one level less crowded and still gets you to Churchgate by <b style="color:#fff">9:45</b>.</p>
+    </div>
+
+    <div class="card" style="padding:18px 20px">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow">Your usual train</span><span style="font-size:12px;color:var(--blue);font-weight:600">Change</span></div>
+      <div class="row" style="justify-content:space-between;margin-top:10px">
+        <div><div class="t num" style="font-size:22px">8:36<small>am</small></div><div class="muted" style="font-size:12.5px;margin-top:5px">Fast · usually <b style="color:var(--l4)">4</b></div></div>
+        <span class="lvl" style="background:var(--l5t);color:var(--l5);height:34px;padding:0 11px;gap:7px;font-size:13px"><b style="font-size:18px">5</b>Can't board</span>
+      </div>
+      <div class="row" style="gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--l5);font-weight:500">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 9v4M12 17h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        Busier than usual · 9 reports in 15 min
+      </div>
+    </div>
+
+    <div class="card" style="padding:16px 20px 8px;flex:1;overflow:hidden">
+      <div class="row" style="justify-content:space-between;margin-bottom:8px"><span class="eyebrow">Live at Borivali</span><span style="font-size:12px;font-weight:600;color:var(--blue)">Live board →</span></div>
+        <div class="row" style="gap:10px;padding:9px 0;border-top:1px solid var(--line)"><b class="num" style="width:38px;font-size:14px">8:25</b><span class="dest" style="font-size:11.5px;flex:1">CHURCHGATE</span><span class="kind f">F</span><span class="ok" style="width:64px;text-align:right;font-size:12px">At Pf 6</span><span class="lvl" style="width:24px;height:24px;font-size:12px;background:var(--l5t);color:var(--l5)">5</span></div>
+        <div class="row" style="gap:10px;padding:9px 0;border-top:1px solid var(--line)"><b class="num" style="width:38px;font-size:14px">8:27</b><span class="dest" style="font-size:11.5px;flex:1">ANDHERI</span><span class="kind">S</span><span class="muted" style="width:64px;text-align:right;font-size:12px">Due 2 min</span><span class="lvl" style="width:24px;height:24px;font-size:12px;background:var(--l3t);color:var(--l3)">3</span></div>
+        <div class="row" style="gap:10px;padding:9px 0;border-top:1px solid var(--line)"><b class="num" style="width:38px;font-size:14px">8:28</b><span class="dest" style="font-size:11.5px;flex:1">VIRAR</span><span class="kind f">F</span><span class="late" style="width:64px;text-align:right;font-size:12px">6 min late</span><span class="lvl" style="width:24px;height:24px;font-size:12px;background:var(--l2t);color:var(--l2)">2</span></div>
+        <div class="row" style="gap:10px;padding:9px 0;border-top:1px solid var(--line)"><b class="num" style="width:38px;font-size:14px">8:31</b><span class="dest" style="font-size:11.5px;flex:1">CHURCHGATE</span><span class="kind f">F</span><span class="late" style="width:64px;text-align:right;font-size:12px">4 min late</span><span class="lvl" style="width:24px;height:24px;font-size:12px;background:var(--l5t);color:var(--l5)">5</span></div>
+    </div>
+  </section>
+
+  <!-- MIDDLE -->
+  <section class="card" style="overflow:hidden;display:flex;flex-direction:column">
+    <div class="row" style="justify-content:space-between;padding:18px 24px 16px;border-bottom:1px solid var(--line)">
+      <div>
+        <h3 style="font-size:18px">Borivali <span style="color:var(--faint);font-weight:500">→</span> Churchgate</h3>
+        <div class="muted" style="font-size:12.5px;margin-top:3px">Next 24 trains until 11:30 am · 46–66 min</div>
+      </div>
+      <div class="seg" style="width:226px"><span class="on">Departure</span><span>Least crowded</span></div>
+    </div>
+
+    <div class="trip">
+      <div><div class="t num">8:31<small>am</small></div><div class="was num">8:27</div></div>
+      <div><div class="row" style="gap:6px"><span class="dest">CHURCHGATE</span><span class="kind f">F</span><span class="tag">WR</span><span class="mono muted" style="font-size:11px">15 car</span></div>
+        <div class="meta"><span class="live"></span><span class="late">4 min late</span>· from Virar · Pf 5 · 49 min</div></div>
+      <div class="secs"><div class="sec" style="background:var(--l5t);color:var(--l5)"><span>Front</span><b>5</b></div><div class="sec" style="background:var(--l5t);color:var(--l5)"><span>Middle</span><b>5</b></div><div class="sec best" style="background:var(--l4t);color:var(--l4)"><span>Back · best</span><b>4</b></div></div>
+      <div class="overall"><span class="lvl" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span></div>
+    </div>
+
+    <div class="trip sel">
+      <div><div class="t num">8:36<small>am</small></div><div class="note" style="color:var(--ink2)">Your usual</div></div>
+      <div><div class="row" style="gap:6px"><span class="dest">CHURCHGATE</span><span class="kind f">F</span><span class="tag">WR</span><span class="mono muted" style="font-size:11px">12 car</span></div>
+        <div class="meta"><span class="live"></span><span class="ok">On time</span>· starts here · Pf 3 · 47 min</div></div>
+      <div class="secs"><div class="sec" style="background:var(--l4t);color:var(--l4)"><span>Front</span><b>4</b></div><div class="sec" style="background:var(--l5t);color:var(--l5)"><span>Middle</span><b>5</b></div><div class="sec best" style="background:var(--l3t);color:var(--l3)"><span>Back · best</span><b>3</b></div></div>
+      <div class="overall"><span class="lvl" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span></div>
+    </div>
+
+    <div class="trip">
+      <div><div class="t num">8:39<small>am</small></div></div>
+      <div><div class="row" style="gap:6px"><span class="dest">CHURCHGATE</span><span class="kind">S</span><span class="tag">WR</span><span class="mono muted" style="font-size:11px">12 car</span></div>
+        <div class="meta"><span class="live"></span><span class="ok">On time</span>· starts here · Pf 1 · 66 min</div></div>
+      <div class="secs"><div class="sec" style="background:var(--l4t);color:var(--l4)"><span>Front</span><b>4</b></div><div class="sec" style="background:var(--l4t);color:var(--l4)"><span>Middle</span><b>4</b></div><div class="sec best" style="background:var(--l3t);color:var(--l3)"><span>Back · best</span><b>3</b></div></div>
+      <div class="overall"><span class="lvl" style="background:var(--l4t);color:var(--l4)"><b>4</b>Packed</span></div>
+    </div>
+
+    <div class="trip">
+      <div><div class="t num">8:44<small>am</small></div><div class="note" style="color:var(--l1)">Best bet</div></div>
+      <div><div class="row" style="gap:6px"><span class="dest">CHURCHGATE</span><span class="kind">S</span><span class="tag">WR</span><span class="tag" style="background:#0f6f86">AC</span><span class="mono muted" style="font-size:11px">15 car</span></div>
+        <div class="meta"><span class="live"></span><span class="ok">On time</span>· starts here · Pf 2 · 61 min</div></div>
+      <div class="secs"><div class="sec best" style="background:var(--l3t);color:var(--l3)"><span>Front · best</span><b>3</b></div><div class="sec" style="background:var(--l4t);color:var(--l4)"><span>Middle</span><b>4</b></div><div class="sec" style="background:var(--l3t);color:var(--l3)"><span>Back</span><b>3</b></div></div>
+      <div class="overall"><span class="lvl" style="background:var(--l3t);color:var(--l3)"><b>3</b>Standing</span></div>
+    </div>
+
+    <div class="trip">
+      <div><div class="t num">8:47<small>am</small></div></div>
+      <div><div class="row" style="gap:6px"><span class="dest">CHURCHGATE</span><span class="kind">S</span><span class="tag">WR</span><span class="mono muted" style="font-size:11px">12 car</span></div>
+        <div class="meta"><span class="live"></span><span class="ok">On time</span>· from Bhayandar · Pf 4 · 63 min</div></div>
+      <div class="secs"><div class="sec" style="background:var(--l4t);color:var(--l4)"><span>Front</span><b>4</b></div><div class="sec" style="background:var(--l4t);color:var(--l4)"><span>Middle</span><b>4</b></div><div class="sec best" style="background:var(--l3t);color:var(--l3)"><span>Back · best</span><b>3</b></div></div>
+      <div class="overall"><span class="lvl" style="background:var(--l4t);color:var(--l4)"><b>4</b>Packed</span></div>
+    </div>
+
+    <div class="trip">
+      <div><div class="t num">8:52<small>am</small></div><div class="was num">8:41</div></div>
+      <div><div class="row" style="gap:6px"><span class="dest">CHURCHGATE</span><span class="kind f">F</span><span class="tag">WR</span><span class="mono muted" style="font-size:11px">12 car</span></div>
+        <div class="meta"><span class="live"></span><span class="late">11 min late</span>· from Virar · Pf 5 · 46 min</div></div>
+      <div class="secs"><div class="sec" style="background:var(--l5t);color:var(--l5)"><span>Front</span><b>5</b></div><div class="sec" style="background:var(--l5t);color:var(--l5)"><span>Middle</span><b>5</b></div><div class="sec" style="background:var(--l5t);color:var(--l5)"><span>Back</span><b>5</b></div></div>
+      <div class="overall"><span class="lvl" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span></div>
+    </div>
+
+    <div class="row" style="justify-content:space-between;margin-top:auto;padding:14px 24px;border-top:1px solid var(--line);background:var(--sunk);font-size:12.5px">
+      <span class="muted">Showing 6 of 24 · levels update every few minutes from live reports</span>
+      <span style="font-weight:600;color:var(--blue)">Show later trains →</span>
+    </div>
+  </section>
+
+  <!-- RIGHT -->
+  <section class="col">
+    <div class="card" style="padding:20px">
+      <div class="row" style="justify-content:space-between">
+        <div><span class="eyebrow">Selected train</span><h3 style="margin-top:4px">8:36 am fast to Churchgate</h3></div>
+        <span class="lvl" style="background:var(--sunk);color:var(--ink);height:30px;padding:0 10px;font-size:12.5px;font-weight:600">Platform 3</span>
+      </div>
+      <div class="ends" style="margin-top:14px"><span>← Virar end</span><span>Churchgate end →</span></div>
+      <div class="coaches">
+        <div class="coach first" style="background:var(--l4t);color:var(--l4)"><span>G</span><b>4</b></div>
+        <div class="coach lad" style="background:var(--l3t);color:var(--l3)"><span>L</span><b>3</b></div>
+        <div class="coach" style="background:var(--l4t);color:var(--l4)"><span>G</span><b>4</b></div>
+        <div class="coach" style="background:var(--l4t);color:var(--l4)"><span>1st</span><b>4</b></div>
+        <div class="coach" style="background:var(--l5t);color:var(--l5)"><span>G</span><b>5</b></div>
+        <div class="coach" style="background:var(--l5t);color:var(--l5)"><span>G</span><b>5</b></div>
+        <div class="coach" style="background:var(--l5t);color:var(--l5)"><span>G</span><b>5</b></div>
+        <div class="coach" style="background:var(--l4t);color:var(--l4)"><span>1st</span><b>4</b></div>
+        <div class="coach" style="background:var(--l3t);color:var(--l3)"><span>G</span><b>3</b></div>
+        <div class="coach" style="background:var(--l3t);color:var(--l3)"><span>G</span><b>3</b></div>
+        <div class="coach pick" style="background:var(--l2t);color:var(--l2)"><span>G</span><b>2</b></div>
+        <div class="coach last lad" style="background:var(--l3t);color:var(--l3)"><span>L</span><b>3</b></div>
+      </div>
+      <div class="ends"><span><span style="display:inline-block;width:10px;height:2px;background:var(--ladies);vertical-align:3px;margin-right:5px"></span>Ladies coach</span><span>G general · 1st first class</span></div>
+      <div class="tip">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2d8a57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:1px"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Stand at the Churchgate end of platform 3, past the south bridge. <b style="color:var(--ink)">Coach 11</b> has the most room.</span>
+      </div>
+    </div>
+
+    <div class="card" style="padding:20px;flex:1">
+      <div class="row" style="justify-content:space-between"><h3>Crowd along the way</h3><span class="muted" style="font-size:12px">Peak 5 · Andheri to Dadar</span></div>
+      <div class="chart">
+        <div class="bar" style="height:78%;background:var(--l4)">4</div>
+        <div class="bar" style="height:100%;background:var(--l5)">5</div>
+        <div class="bar" style="height:100%;background:var(--l5)">5</div>
+        <div class="bar" style="height:96%;background:var(--l5)">5</div>
+        <div class="bar" style="height:70%;background:var(--l4)">4</div>
+        <div class="bar" style="height:50%;background:var(--l3)">3</div>
+        <div class="bar" style="height:32%;background:var(--l2)">2</div>
+      </div>
+      <div class="xl"><span>BVI</span><span>ADH</span><span>BA</span><span>DDR</span><span>BCT</span><span>MEL</span><span>CCG</span></div>
+      <div class="muted" style="font-size:12.5px;margin-top:12px;line-height:1.45">Most people get off at Dadar and Mumbai Central, so it eases for the last 3 stops.</div>
+    </div>
+
+    <div class="card" style="padding:20px">
+      <div class="row" style="justify-content:space-between"><h3>On this train?</h3><span class="muted" style="font-size:12px">Takes 5 seconds</span></div>
+      <div class="muted" style="font-size:12.5px;margin-top:4px">Tap how full your section is right now.</div>
+      <div class="rep">
+        <div style="background:var(--l1t);color:var(--l1)"><b>1</b><span>Empty</span></div>
+        <div style="background:var(--l2t);color:var(--l2)"><b>2</b><span>Seats</span></div>
+        <div style="background:var(--l3t);color:var(--l3)"><b>3</b><span>Standing</span></div>
+        <div style="background:var(--l4t);color:var(--l4)"><b>4</b><span>Packed</span></div>
+        <div style="background:var(--l5t);color:var(--l5)"><b>5</b><span>Can't board</span></div>
+      </div>
+      <div class="row" style="justify-content:space-between;margin-top:12px;font-size:12px" ><span class="muted">Your trust score <b style="color:var(--ink)">74</b> · 31 reports</span><span class="muted">12 people reported this train</span></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

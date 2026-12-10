@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gardi desktop mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+  :root{
+    --page:#f6f5f2;--card:#ffffff;--raised:#efede8;--hair:rgba(31,27,22,.08);--hair2:rgba(31,27,22,.14);
+    --text:#1f1b16;--text2:#5e554a;--muted:#7b7266;
+    --signal:#f2c230;--neg:#c4362d;
+    --l1:#2f8f5b;--l2:#6f9a2e;--l3:#c9970a;--l4:#d2691e;--l5:#c4362d;
+    --l1t:#e7f2ea;--l2t:#eef3e1;--l3t:#f8efd2;--l4t:#f8e6d8;--l5t:#f6e0dd;
+    --board:#151411;--led:#f2c230;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--page);color:var(--text);width:1440px;height:900px;overflow:hidden;font-size:14px;line-height:20px;-webkit-font-smoothing:antialiased}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .num{font-variant-numeric:tabular-nums}
+  .row{display:flex;align-items:center}
+  .between{justify-content:space-between}
+  .t2{color:var(--text2)} .mu{color:var(--muted)}
+  .small{font-size:12px;line-height:16px}
+  .cap{font-size:13px;line-height:20px}
+  .ico{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .card{background:var(--card);border:1px solid var(--hair);border-radius:16px}
+  .label{font-size:13px;line-height:20px;color:var(--text2)}
+  h2{font-size:18px;line-height:24px;font-weight:500}
+  h3{font-size:15px;line-height:20px;font-weight:500}
+  .link{color:var(--text);font-weight:500;transition:color 160ms var(--ease)}
+
+  header{height:56px;display:flex;align-items:center;padding:0 32px;background:var(--card);border-bottom:1px solid var(--hair)}
+  .brand{display:flex;align-items:center;gap:8px;width:312px}
+  .mark{width:24px;height:24px;border-radius:6px;background:var(--signal);display:grid;place-items:center;color:var(--text)}
+  .brand b{font-size:17px;font-weight:600}
+  nav{display:flex;gap:4px;margin-left:24px}
+  nav a{height:32px;display:flex;align-items:center;padding:0 12px;border-radius:8px;color:var(--text2)}
+  nav a.on{background:var(--raised);color:var(--text);font-weight:500}
+  .status{margin-left:auto;display:flex;align-items:center;gap:16px}
+  .dot{width:8px;height:8px;border-radius:50%;flex:none}
+
+  main{display:grid;grid-template-columns:312px minmax(0,1fr) 392px;gap:24px;padding:24px 32px;height:844px}
+  .col{display:flex;flex-direction:column;gap:16px;min-height:0}
+
+  .route{position:relative;background:var(--raised);border-radius:10px;padding:0 12px}
+  .stop{display:flex;align-items:center;gap:12px;height:52px}
+  .stop+.stop{border-top:1px solid var(--hair)}
+  .pin{width:10px;height:10px;border-radius:50%;border:2px solid var(--text);background:var(--card);flex:none}
+  .pin.to{background:var(--text)}
+  .stop b{display:block;font-size:15px;font-weight:500}
+  .swap{position:absolute;right:12px;top:36px;width:32px;height:32px;border-radius:8px;background:var(--card);border:1px solid var(--hair2);display:grid;place-items:center;color:var(--text2)}
+  .seg{display:flex;background:var(--raised);border-radius:10px;padding:4px;gap:4px}
+  .seg span{flex:1;height:28px;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--text2);border-radius:6px}
+  .seg span.on{background:var(--card);color:var(--text);font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.05),0 0 0 1px var(--hair)}
+  .input{display:flex;align-items:center;justify-content:space-between;background:var(--raised);border-radius:10px;padding:0 12px;height:36px}
+  .chips{display:flex;gap:8px}
+  .chip{height:28px;display:flex;align-items:center;padding:0 12px;border-radius:8px;font-size:13px;color:var(--text2);border:1px solid var(--hair2);white-space:nowrap}
+  .chip.on{background:var(--text);border-color:var(--text);color:#fff;font-weight:500}
+
+  .tl{display:flex;align-items:center;gap:8px}
+  .dest{font:500 13px/16px "IBM Plex Mono",monospace;letter-spacing:.02em}
+  .kind{font:600 11px/14px "IBM Plex Mono",monospace;width:18px;text-align:center;border-radius:4px;border:1px solid var(--text)}
+  .kind.f{background:var(--text);color:#fff}
+  .meta{font:400 12px/16px "IBM Plex Mono",monospace;color:var(--muted)}
+
+  .lv{display:inline-flex;align-items:center;gap:8px;height:28px;padding:0 10px;border-radius:8px;font-size:13px;font-weight:500;white-space:nowrap}
+  .lv b{font:600 15px/1 "IBM Plex Mono",monospace}
+
+  .trip{display:grid;grid-template-columns:88px minmax(0,1fr) auto;column-gap:16px;row-gap:12px;align-items:center;padding:16px 24px;border-bottom:1px solid var(--hair);position:relative}
+  .trip>:nth-child(1){grid-row:1/3;align-self:start}
+  .trip>:nth-child(3){grid-column:2/4;grid-row:2}
+  .trip>:nth-child(4){grid-column:3;grid-row:1}
+  .trip.sel{background:#fbfaf7}
+  .trip.sel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--signal)}
+  .time{font-size:26px;line-height:28px;font-weight:500}
+  .time small{font-size:12px;color:var(--muted);font-weight:400;margin-left:2px}
+  .under{font-size:12px;line-height:16px;margin-top:4px}
+  .was{color:var(--muted);text-decoration:line-through}
+  .secs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .sec{height:28px;border-radius:6px;background:var(--raised);display:flex;align-items:center;justify-content:space-between;padding:0 10px;font-size:12px;color:var(--text2)}
+  .sec i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:8px}
+  .sec b{font:500 13px/1 "IBM Plex Mono",monospace;color:var(--text)}
+  .sec.best{background:var(--card);box-shadow:inset 0 0 0 1px var(--hair2)}
+
+  .board{background:var(--board);border-radius:16px;padding:20px;color:#efe9de}
+  .ledrow{display:flex;align-items:center;justify-content:space-between;font:500 15px/20px "IBM Plex Mono",monospace;color:var(--led);letter-spacing:.04em}
+  .ledrow .kd{border:1px solid var(--led);border-radius:4px;padding:0 4px;font-size:12px;line-height:16px;margin:0 8px}
+  .bsub{font:400 12px/16px "IBM Plex Mono",monospace;color:#a39b8e;margin-top:4px}
+  .coaches{display:flex;gap:4px;margin-top:8px}
+  .coach{flex:1;height:44px;border-radius:4px;display:flex;align-items:center;justify-content:center;font:600 14px/1 "IBM Plex Mono",monospace;color:#151411}
+  .coach.first{border-radius:12px 4px 4px 12px}
+  .coach.last{border-radius:4px 12px 12px 4px}
+  .coach.pick{box-shadow:0 0 0 2px var(--board),0 0 0 4px var(--led)}
+  .ctype{display:flex;gap:4px;margin-top:8px}
+  .ctype span{flex:1;text-align:center;font:400 11px/16px "IBM Plex Mono",monospace;color:#8f877a}
+  .ctype span.lad{color:#e79abd}
+  .ends{display:flex;justify-content:space-between;font:400 11px/16px "IBM Plex Mono",monospace;color:#8f877a;margin-top:16px}
+  .advice{display:flex;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid #2e2b25;font-size:13px;line-height:20px;color:#d8d1c4}
+
+  .chart{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:128px;border-bottom:1px solid var(--hair2);background:repeating-linear-gradient(to top,transparent 0 31px,var(--hair) 31px 32px)}
+  .bar{border-radius:4px 4px 0 0}
+  .vals,.xl{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+  .xl span,.vals span{text-align:center;font:400 11px/16px "IBM Plex Mono",monospace;color:var(--muted)}
+
+  .rep{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}
+  .rep div{height:56px;border-radius:10px;background:var(--raised);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:background-color 160ms var(--ease),transform 120ms var(--ease)}
+  .rep b{display:flex;align-items:center;gap:6px;font:600 16px/1 "IBM Plex Mono",monospace}
+  .rep b i{width:8px;height:8px;border-radius:2px}
+  .rep span{font-size:11px;line-height:16px;color:var(--text2)}
+
+  .lb{display:grid;grid-template-columns:40px minmax(0,1fr) 20px 80px 24px;gap:8px;align-items:center;height:40px;border-top:1px solid var(--hair)}
+  .sq{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;font:600 12px/1 "IBM Plex Mono",monospace}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="mark"><svg class="ico" viewBox="0 0 24 24" style="width:14px;height:14px;stroke-width:2"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l1-4M15 20l-1-4"/></svg></div>
+    <b>Gardi</b><span class="mono small mu" style="margin-left:4px">Mumbai locals</span>
+  </div>
+  <nav><a class="on">Trains</a><a>Live board</a><a>Line heatmap</a><a>You</a></nav>
+  <div class="status">
+    <span class="row cap t2" style="gap:8px"><span class="dot" style="background:var(--l1)"></span>Live from RailRadar · 40 s ago</span>
+    <span class="cap num">Thu 10 Dec, 8:24 am</span>
+  </div>
+</header>
+
+<main>
+  <section class="col">
+    <div class="card" style="padding:20px;display:flex;flex-direction:column;gap:12px">
+      <div class="route">
+        <div class="stop"><span class="pin"></span><div><span class="small mu">From</span><b>Borivali</b></div></div>
+        <div class="stop"><span class="pin to"></span><div><span class="small mu">To</span><b>Churchgate</b></div></div>
+        <div class="swap"><svg class="ico" viewBox="0 0 24 24"><path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/></svg></div>
+      </div>
+      <div class="row" style="gap:8px">
+        <div class="seg" style="width:128px;flex:none"><span class="on">Leave</span><span>Arrive</span></div>
+        <div class="input" style="flex:1;min-width:0"><span class="row" style="gap:8px"><span class="cap t2">Today</span><b class="mono num" style="font-weight:500">08:30</b></span><svg class="ico t2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      </div>
+      <div class="chips"><span class="chip on">All trains</span><span class="chip">Fast</span><span class="chip">Slow</span><span class="chip">Raining</span></div>
+    </div>
+
+    <div class="card" style="padding:20px">
+      <div class="row t2" style="gap:8px"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="label">Best time to leave</span></div>
+      <p style="margin-top:8px;font-size:15px;line-height:24px">Take the <b style="font-weight:600">8:44 slow</b>, 14 min later. It's a level less crowded and still reaches Churchgate by 9:45</p>
+    </div>
+
+    <div class="card" style="padding:20px">
+      <div class="row between"><span class="label">Your usual train</span><span class="cap link">Change</span></div>
+      <div class="row between" style="margin-top:8px">
+        <div><div class="time num" style="font-size:22px;line-height:24px">8:36<small>am</small></div><div class="meta" style="margin-top:4px">Fast · usually 4</div></div>
+        <span class="lv" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span>
+      </div>
+      <div class="row cap" style="gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--hair);color:var(--neg)">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        Busier than usual · 9 reports in 15 min
+      </div>
+    </div>
+
+    <div class="card" style="padding:16px 20px 4px;flex:1;overflow:hidden">
+      <div class="row between" style="margin-bottom:8px"><span class="label">Live at Borivali</span><span class="cap link">Live board →</span></div>
+      <div class="lb"><b class="mono num" style="font-weight:500">8:25</b><span class="dest" style="font-size:12px">CHURCHGATE</span><span class="kind f">F</span><span class="meta" style="text-align:right">at Pf 6</span><span class="sq" style="background:var(--l5t);color:var(--l5)">5</span></div>
+      <div class="lb"><b class="mono num" style="font-weight:500">8:27</b><span class="dest" style="font-size:12px">ANDHERI</span><span class="kind">S</span><span class="meta" style="text-align:right">in 2 min</span><span class="sq" style="background:var(--l3t);color:#8f6b04">3</span></div>
+      <div class="lb"><b class="mono num" style="font-weight:500">8:28</b><span class="dest" style="font-size:12px">VIRAR</span><span class="kind f">F</span><span class="meta" style="text-align:right;color:var(--neg)">6 min late</span><span class="sq" style="background:var(--l2t);color:var(--l2)">2</span></div>
+      <div class="lb"><b class="mono num" style="font-weight:500">8:31</b><span class="dest" style="font-size:12px">CHURCHGATE</span><span class="kind f">F</span><span class="meta" style="text-align:right;color:var(--neg)">4 min late</span><span class="sq" style="background:var(--l5t);color:var(--l5)">5</span></div>
+    </div>
+  </section>
+
+  <section class="card" style="overflow:hidden;display:flex;flex-direction:column">
+    <div class="row between" style="padding:20px 24px 16px;border-bottom:1px solid var(--hair)">
+      <div>
+        <h2>Borivali to Churchgate</h2>
+        <div class="meta" style="margin-top:4px">24 trains until 11:30 am · 46–66 min</div>
+      </div>
+      <div class="seg" style="width:232px"><span class="on">Departure</span><span>Least crowded</span></div>
+    </div>
+
+    <div class="trip">
+      <div><div class="time num">8:31<small>am</small></div><div class="under mono was">8:27</div></div>
+      <div><div class="tl"><span class="dest">CHURCHGATE</span><span class="kind f">F</span><span class="meta">15 car · WR</span></div>
+        <div class="meta" style="margin-top:4px"><span style="color:var(--neg)">4 min late</span> · from Virar · Pf 5 · 49 min</div></div>
+      <div class="secs"><div class="sec"><span><i style="background:var(--l5)"></i>Front</span><b>5</b></div><div class="sec"><span><i style="background:var(--l5)"></i>Middle</span><b>5</b></div><div class="sec best"><span><i style="background:var(--l4)"></i>Back, best</span><b>4</b></div></div>
+      <span class="lv" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span>
+    </div>
+
+    <div class="trip sel">
+      <div><div class="time num">8:36<small>am</small></div><div class="under t2">Your usual</div></div>
+      <div><div class="tl"><span class="dest">CHURCHGATE</span><span class="kind f">F</span><span class="meta">12 car · WR</span></div>
+        <div class="meta" style="margin-top:4px">On time · starts here · Pf 3 · 47 min</div></div>
+      <div class="secs"><div class="sec"><span><i style="background:var(--l4)"></i>Front</span><b>4</b></div><div class="sec"><span><i style="background:var(--l5)"></i>Middle</span><b>5</b></div><div class="sec best"><span><i style="background:var(--l3)"></i>Back, best</span><b>3</b></div></div>
+      <span class="lv" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span>
+    </div>
+
+    <div class="trip">
+      <div><div class="time num">8:39<small>am</small></div></div>
+      <div><div class="tl"><span class="dest">CHURCHGATE</span><span class="kind">S</span><span class="meta">12 car · WR</span></div>
+        <div class="meta" style="margin-top:4px">On time · starts here · Pf 1 · 66 min</div></div>
+      <div class="secs"><div class="sec"><span><i style="background:var(--l4)"></i>Front</span><b>4</b></div><div class="sec"><span><i style="background:var(--l4)"></i>Middle</span><b>4</b></div><div class="sec best"><span><i style="background:var(--l3)"></i>Back, best</span><b>3</b></div></div>
+      <span class="lv" style="background:var(--l4t);color:var(--l4)"><b>4</b>Packed</span>
+    </div>
+
+    <div class="trip">
+      <div><div class="time num">8:44<small>am</small></div><div class="under t2">Best bet</div></div>
+      <div><div class="tl"><span class="dest">CHURCHGATE</span><span class="kind">S</span><span class="meta">15 car · AC · WR</span></div>
+        <div class="meta" style="margin-top:4px">On time · starts here · Pf 2 · 61 min</div></div>
+      <div class="secs"><div class="sec best"><span><i style="background:var(--l3)"></i>Front, best</span><b>3</b></div><div class="sec"><span><i style="background:var(--l4)"></i>Middle</span><b>4</b></div><div class="sec"><span><i style="background:var(--l3)"></i>Back</span><b>3</b></div></div>
+      <span class="lv" style="background:var(--l3t);color:#8f6b04"><b>3</b>Standing</span>
+    </div>
+
+    <div class="trip">
+      <div><div class="time num">8:47<small>am</small></div></div>
+      <div><div class="tl"><span class="dest">CHURCHGATE</span><span class="kind">S</span><span class="meta">12 car · WR</span></div>
+        <div class="meta" style="margin-top:4px">On time · from Bhayandar · Pf 4 · 63 min</div></div>
+      <div class="secs"><div class="sec"><span><i style="background:var(--l4)"></i>Front</span><b>4</b></div><div class="sec"><span><i style="background:var(--l4)"></i>Middle</span><b>4</b></div><div class="sec best"><span><i style="background:var(--l3)"></i>Back, best</span><b>3</b></div></div>
+      <span class="lv" style="background:var(--l4t);color:var(--l4)"><b>4</b>Packed</span>
+    </div>
+
+    <div class="trip">
+      <div><div class="time num">8:52<small>am</small></div><div class="under mono was">8:41</div></div>
+      <div><div class="tl"><span class="dest">CHURCHGATE</span><span class="kind f">F</span><span class="meta">12 car · WR</span></div>
+        <div class="meta" style="margin-top:4px"><span style="color:var(--neg)">11 min late</span> · from Virar · Pf 5 · 46 min</div></div>
+      <div class="secs"><div class="sec"><span><i style="background:var(--l5)"></i>Front</span><b>5</b></div><div class="sec"><span><i style="background:var(--l5)"></i>Middle</span><b>5</b></div><div class="sec"><span><i style="background:var(--l5)"></i>Back</span><b>5</b></div></div>
+      <span class="lv" style="background:var(--l5t);color:var(--l5)"><b>5</b>Can't board</span>
+    </div>
+
+    <div class="row between cap" style="margin-top:auto;padding:12px 24px;border-top:1px solid var(--hair)">
+      <span class="mu">Showing 6 of 24 · crowd updates from live reports every few minutes</span>
+      <span class="link">Later trains →</span>
+    </div>
+  </section>
+
+  <section class="col">
+    <div class="board">
+      <div class="ledrow"><span>08:36 CHURCHGATE<span class="kd">F</span>12</span><span>PF 3</span></div>
+      <div class="bsub">On time · from Borivali · 47 min</div>
+      <div class="ends"><span>← Virar end</span><span>Churchgate end →</span></div>
+      <div class="coaches">
+        <div class="coach first" style="background:var(--l4)">4</div>
+        <div class="coach" style="background:var(--l3)">3</div>
+        <div class="coach" style="background:var(--l4)">4</div>
+        <div class="coach" style="background:var(--l4)">4</div>
+        <div class="coach" style="background:var(--l5);color:#fff">5</div>
+        <div class="coach" style="background:var(--l5);color:#fff">5</div>
+        <div class="coach" style="background:var(--l5);color:#fff">5</div>
+        <div class="coach" style="background:var(--l4)">4</div>
+        <div class="coach" style="background:var(--l3)">3</div>
+        <div class="coach" style="background:var(--l3)">3</div>
+        <div class="coach pick" style="background:var(--l2)">2</div>
+        <div class="coach last" style="background:var(--l3)">3</div>
+      </div>
+      <div class="ctype"><span>G</span><span class="lad">L</span><span>G</span><span>1st</span><span>G</span><span>G</span><span>G</span><span>1st</span><span>G</span><span>G</span><span>G</span><span class="lad">L</span></div>
+      <div class="advice">
+        <svg class="ico" viewBox="0 0 24 24" style="color:var(--led);margin-top:2px"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Stand at the Churchgate end of platform 3, past the south bridge. Coach 11 has the most room</span>
+      </div>
+    </div>
+
+    <div class="card" style="padding:20px;flex:1">
+      <div class="row between"><h3>Crowd along the way</h3><span class="meta">peak 5, Andheri to Dadar</span></div>
+      <div class="vals" style="margin-top:16px"><span>4</span><span>5</span><span>5</span><span>5</span><span>4</span><span>3</span><span>2</span></div>
+      <div class="chart" style="margin-top:4px">
+        <div class="bar" style="height:76%;background:var(--l4)"></div>
+        <div class="bar" style="height:100%;background:var(--l5)"></div>
+        <div class="bar" style="height:100%;background:var(--l5)"></div>
+        <div class="bar" style="height:96%;background:var(--l5)"></div>
+        <div class="bar" style="height:72%;background:var(--l4)"></div>
+        <div class="bar" style="height:50%;background:var(--l3)"></div>
+        <div class="bar" style="height:28%;background:var(--l2)"></div>
+      </div>
+      <div class="xl" style="margin-top:8px"><span>BVI</span><span>ADH</span><span>BA</span><span>DDR</span><span>BCT</span><span>MEL</span><span>CCG</span></div>
+      <p class="cap t2" style="margin-top:12px">Most people get off at Dadar and Mumbai Central, so it eases for the last three stops</p>
+    </div>
+
+    <div class="card" style="padding:20px">
+      <div class="row between"><h3>On this train?</h3><span class="meta">12 reports so far</span></div>
+      <div class="cap t2" style="margin-top:4px">Tap how full your section is</div>
+      <div class="rep">
+        <div><b><i style="background:var(--l1)"></i>1</b><span>Empty</span></div>
+        <div><b><i style="background:var(--l2)"></i>2</b><span>Seats</span></div>
+        <div><b><i style="background:var(--l3)"></i>3</b><span>Standing</span></div>
+        <div><b><i style="background:var(--l4)"></i>4</b><span>Packed</span></div>
+        <div><b><i style="background:var(--l5)"></i>5</b><span>Can't board</span></div>
+      </div>
+      <div class="meta" style="margin-top:12px">Your trust score 74 · 31 reports</div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

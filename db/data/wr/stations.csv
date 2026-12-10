@@ -1,0 +1,38 @@
+station_id,station_code,station_name,canonical_station_name,pdf_station_labels,latitude,longitude,platform_count,line,sequence_down,sequence_up
+MSR001,CCG,Churchgate,Churchgate,CHURCHGATE,18.935480,72.827174,4,Western,1,37
+MSR002,MEL,Marine Lines,Marine Lines,Marine Lines,18.945764,72.823719,4,Western,2,36
+MSR003,CYR,Charni Road,Charni Road,Charni Road,18.951844,72.818240,4,Western,3,35
+MSR004,GTR,Grant Road,Grant Road,Grant Road,18.963355,72.815826,4,Western,4,34
+MSR005,MMCT,Mumbai Central,Mumbai Central,M'BAI CENTRAL; M'BAI CENTRAL (L); M'BAI CENTRAL(L),18.969586,72.819315,9,Western,5,33
+MSR006,MX,Mahalaxmi,Mahalaxmi,Mahalakshmi,18.982520,72.824220,3,Western,6,32
+MSR007,PL,Lower Parel,Lower Parel,Lower Parel,18.995680,72.830276,3,Western,7,31
+MSR008,PBHD,Prabhadevi,Prabhadevi,Prabhadevi,19.007472,72.835897,2,Western,8,30
+MSR009,DDR,Dadar (Western),Dadar (Western),DADAR,19.019227,72.842848,7,Western,9,29
+MSR010,MRU,Matunga Road,Matunga Road,Matunga Road,19.027815,72.846681,2,Western,10,28
+MSR011,MM,Mahim Junction,Mahim Junction,Mahim Jn.,19.040663,72.846604,6,Western,11,27
+MSR012,BA,Bandra,Bandra,BANDRA,19.054979,72.840220,7,Western,12,26
+MSR013,KHAR,Khar Road,Khar Road,Khar Road,19.068241,72.840041,6,Western,13,25
+MSR014,STC,Santacruz,Santacruz,Santa Cruz,19.081522,72.841757,6,Western,14,24
+MSR015,VLP,Vile Parle,Vile Parle,Vile Parle,19.099910,72.844004,6,Western,15,23
+MSR016,ADH,Andheri,Andheri,ANDHERI,19.119698,72.846420,9,Western,16,22
+MSR017,JOS,Jogeshwari,Jogeshwari,Jogeshwari,19.141154,72.849421,6,Western,17,21
+MSR018,RMAR,Ram Mandir,Ram Mandir,Ram Mandir,19.151023,72.850147,4,Western,18,20
+MSR019,GMN,Goregaon,Goregaon,Goregaon,19.164869,72.849549,7,Western,19,19
+MSR020,MDD,Malad,Malad,Malad,19.186719,72.848588,4,Western,20,18
+MSR021,KILE,Kandivli,Kandivli,Kandivali; Kandivli,19.204114,72.851738,4,Western,21,17
+MSR022,BVI,Borivali,Borivali,BORIVALI,19.229068,72.857363,10,Western,22,16
+MSR023,DIC,Dahisar,Dahisar,Dahisar,19.249357,72.859630,4,Western,23,15
+MSR024,MIRA,Mira Road,Mira Road,Mira Road,19.281697,72.856068,4,Western,24,14
+MSR025,BYR,Bhayandar,Bhayandar,BHAYANDAR; BHAYANDER; Bhayandar,19.310185,72.852699,6,Western,25,13
+MSR026,NIG,Naigaon,Naigaon,Naigaon,19.351093,72.846523,4,Western,26,12
+MSR027,BSR,Vasai Road,Vasai Road,VASAI ROAD; Vasai Road,19.382668,72.832025,7,Western,27,11
+MSR028,NSP,Nallasopara,Nallasopara,N a l l a S o p a r a; Nalla Sopara; Nallasopara,19.417900,72.818569,4,Western,28,10
+MSR029,VR,Virar,Virar,VIRAR,19.455306,72.811816,8,Western,29,9
+MSR030,VTN,Vaitarna,Vaitarna,Vaiterna,19.518652,72.849977,2,Western,30,8
+MSR031,SAH,Saphale,Saphale,SAPHALE; Saphale,19.577132,72.821881,2,Western,31,7
+MSR032,KLV,Kelve Road,Kelve Road,Kelve Road,19.624053,72.791175,3,Western,32,6
+MSR033,PLG,Palghar,Palghar,PALGHAR,19.697888,72.771889,3,Western,33,5
+MSR034,UOI,Umroli,Umroli,Umroli,19.755761,72.760451,2,Western,34,4
+MSR035,BOR,Boisar,Boisar,BOISAR; Boisar,19.798486,72.761452,3,Western,35,3
+MSR036,VGN,Vangaon,Vangaon,Vangaon,19.882991,72.763166,3,Western,36,2
+MSR037,DRD,Dahanu Road,Dahanu Road,DAHANU ROAD,19.991524,72.743408,5,Western,37,1

@@ -1,0 +1,1649 @@
+train_id,train_number,station_name,station_code,note_type,note_text,source,source_document,source_page,timetable_effective_from
+WR_2026_DN_0001,93001,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0002,90001,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0003,92001,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0003,92001,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0004,92003,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0005,90003,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0006,92005,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0007,93201,,,coach_count,15 CAR,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0007,93201,Virar,VR,dahanu_15car_renumbering,Replaces 1-stop Virar boundary placeholder 93003 (12 CAR) in wr_ptt78_dn_2026-05-01.pdf P1 with full 15-car VR-DRD schedule 93201 from wr_ptt78_dahanu_2026-05-01.pdf.,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0008,90007,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0009,90007A,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0010,94001,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0010,94001,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0011,90009,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0012,90011,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0013,90013,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0014,90015,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0015,90017,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0015,90017,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0016,90019,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0017,90021,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0018,92007,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0019,90025,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0020,90027,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0021,90029,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0022,92009,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0023,93005,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0024,90031,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0025,90033,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0026,90035,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0027,90037,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0028,90039,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0029,90041,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,2,2026-05-01
+WR_2026_DN_0030,90043,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0031,90045,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0031,90045,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0032,90047,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0033,90049,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0034,92011,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0035,92013,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0036,94003,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0036,94003,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0037,90051,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0038,90053,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0039,92229,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0040,90057,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0041,92015,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0042,90059,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0043,94005,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0043,94005,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0043,94005,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,3,2026-05-01
+WR_2026_DN_0044,90061,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0045,93007,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0046,90067,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0047,90069,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0048,90071,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0049,92213,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0050,92017,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0051,90077,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0052,90079,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0052,90079,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0053,92019,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0054,94007,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0054,94007,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0055,90083,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0056,90085,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0057,90087,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0057,90087,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0058,94111,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0058,94111,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,4,2026-05-01
+WR_2026_DN_0059,90091,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0060,90093,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0061,92021,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0062,92023,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0062,92023,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0063,92025,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0064,90097,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0064,90097,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0065,94107,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0065,94107,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0066,90101,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0067,92027,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0068,94009,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0068,94009,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0069,90105,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0070,90107,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0071,94011,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0071,94011,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0071,94011,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0072,90109,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0073,90111,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,5,2026-05-01
+WR_2026_DN_0074,90113,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0075,90115,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0076,94109,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0076,94109,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0077,94123,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0077,94123,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0078,92029,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0078,92029,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0079,92031,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0080,92033,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0080,92033,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0081,90121,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0082,94135,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0082,94135,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0083,90125,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0084,90127,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0085,90129,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0086,93009,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0087,90131,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,6,2026-05-01
+WR_2026_DN_0088,90133,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0089,90135,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0090,92035,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0091,90139,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0092,90141,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0093,90143,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0094,90145,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0094,90145,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0095,90147,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0096,90149,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0097,94013,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0097,94013,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0098,90151,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0099,90153,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0100,92037,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0101,90155,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0102,90157,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,7,2026-05-01
+WR_2026_DN_0103,94015,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0103,94015,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0104,92039,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0105,92041,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0106,90161,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0107,90163,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0107,90163,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0108,93011,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0109,90165,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0109,90165,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0110,90167,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0111,90169,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0112,90171,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0113,90173,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0114,90175,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0115,94017,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0115,94017,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0115,94017,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0116,90179,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0117,92043,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,8,2026-05-01
+WR_2026_DN_0118,90181,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0119,90183,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0120,90185,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0121,92045,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0122,92047,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0123,93013,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0124,90187,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0125,90189,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0126,90191,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0127,90193,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0127,90193,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0128,92049,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0129,92051,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0129,92051,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0130,90195,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0131,90197,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0132,90199,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,9,2026-05-01
+WR_2026_DN_0133,90201,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0134,90203,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0135,90205,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0136,94113,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0136,94113,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0137,90209,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0137,90209,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0138,92231,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0139,90213,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0140,92053,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0141,90215,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0142,90217,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0143,92055,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0143,92055,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0144,90219,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0145,90221,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0146,90223,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0147,92057,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,10,2026-05-01
+WR_2026_DN_0148,90225,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0149,94019,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0149,94019,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0150,93015,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0151,90227,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0152,90229,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0153,94021,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0153,94021,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0154,90231,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0155,90233,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0156,90235,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0157,90237,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0158,92215,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0159,90241,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0160,90243,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0161,90245,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0162,90247,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0162,90247,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,11,2026-05-01
+WR_2026_DN_0163,92211,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0164,92059,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0165,92061,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0166,90251,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0167,94125,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0167,94125,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0168,90255,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0169,92063,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0170,92065,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0171,92067,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0172,90257,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0173,94023,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0173,94023,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0174,90259,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0174,90259,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0175,94025,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0175,94025,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0176,90263,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0177,90265,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,12,2026-05-01
+WR_2026_DN_0178,94027,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0178,94027,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0179,90269,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0180,90271,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0181,90273,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0182,90275,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0183,92069,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0183,92069,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0184,93017,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0185,90275A,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0186,90277,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0187,90279,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0188,92071,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0189,90281,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0190,90283,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0191,90285,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0192,90287,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,13,2026-05-01
+WR_2026_DN_0193,90289,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0193,90289,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0194,90291,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0195,90293,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0196,94137,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0196,94137,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0197,90297,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0198,92073,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0199,90299,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0200,93203,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0201,92075,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0202,90301,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0202,90301,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0203,90303,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0204,92077,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0205,90305,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0206,90307,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,14,2026-05-01
+WR_2026_DN_0207,92079,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0207,92079,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0208,90309,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0208,90309,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0209,90311,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0210,90313,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0211,90315,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0212,92081,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0212,92081,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0213,94029,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0213,94029,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0213,94029,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0214,92233,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0215,92235,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0216,90321,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0217,90323,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0218,90325,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0219,94031,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0219,94031,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0220,90329,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0221,94033,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0221,94033,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,15,2026-05-01
+WR_2026_DN_0222,90333,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0223,92083,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0224,90337,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0225,90339,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0226,90341,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0227,90343,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0228,92217,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0229,93021,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0230,90347,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0231,90349,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0232,90351,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0233,94035,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0233,94035,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0233,94035,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0234,92085,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0235,90353,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0236,90355,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,16,2026-05-01
+WR_2026_DN_0237,90357,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0238,90359,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0239,90361,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0240,93023,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0241,90363,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0242,90365,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0243,90369,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0244,90371,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0245,90373,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0246,90375,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0247,94127,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0247,94127,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0248,90379,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0249,90381,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0250,92087,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0251,94037,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0251,94037,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,17,2026-05-01
+WR_2026_DN_0252,90385,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0252,90385,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0253,90387,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0254,90389,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0255,90391,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0256,92089,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0257,90393,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0258,92091,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0259,90395,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0260,94115,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0260,94115,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0261,90399,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0262,90401,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0263,90403,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0264,90405,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0264,90405,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0265,92093,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0265,92093,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0266,90407,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,18,2026-05-01
+WR_2026_DN_0267,90409,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0268,90411,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0269,94039,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0269,94039,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0270,90413,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0271,92095,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0272,94139,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0272,94139,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0273,92097,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0274,93025,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0275,90417,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0275,90417,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0276,90419,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0277,90421,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0278,90423,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0279,90425,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0280,90427,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0281,92099,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,19,2026-05-01
+WR_2026_DN_0282,92101,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0282,92101,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0283,92103,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0283,92103,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0284,90431,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0284,90431,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0285,90433,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0286,90435,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0287,90437,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0288,94041,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0288,94041,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0289,90441,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0289,90441,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0290,90443,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0291,90445,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0292,90447,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0293,90449,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0294,94043,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0294,94043,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0295,90453,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0295,90453,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0296,94045,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0296,94045,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,20,2026-05-01
+WR_2026_DN_0297,90465A,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0298,90459,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0299,90461,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0300,90463,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0301,94047,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0301,94047,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0301,94047,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0302,90465,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0303,92237,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0304,90467,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0305,92105,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0306,90469,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0307,90471,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0308,90473,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0309,92107,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0310,92109,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0311,90475,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,21,2026-05-01
+WR_2026_DN_0312,94049,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0312,94049,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0313,90481,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0314,90483,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0315,90485,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0316,90487,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0317,90489,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0318,90491,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0318,90491,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0319,92111,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0320,92113,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0320,92113,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0321,90493,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0322,92115,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0323,90495,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0324,90497,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0325,90499,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,22,2026-05-01
+WR_2026_DN_0326,90501,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0327,90501A,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0328,90503,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0329,90505,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0330,90507,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0331,92219,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0332,94117,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0332,94117,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0333,94051,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0333,94051,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0333,94051,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0334,93205,,,coach_count,15 CAR,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0334,93205,Virar,VR,dahanu_15car_renumbering,Replaces 1-stop Virar boundary placeholder 93027 (12 CAR) in wr_ptt78_dn_2026-05-01.pdf P23 with full 15-car VR-DRD schedule 93205 from wr_ptt78_dahanu_2026-05-01.pdf.,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0335,92117,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0335,92117,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0336,90513,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0337,92119,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0338,90517,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0338,90517,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0339,90519,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0340,90521,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,23,2026-05-01
+WR_2026_DN_0341,90523,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0342,90525,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0343,92121,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0344,90527,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0345,94053,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0345,94053,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0346,90531,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0347,90533,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0347,90533,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0348,92123,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0348,92123,Jogeshwari,JOS,operational_note,Foll,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0348,92123,Goregaon,GMN,operational_note,12931,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0348,92123,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0349,93029,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0350,92125,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0351,92127,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0352,90535,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0353,90537,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0354,90539,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0355,90541,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,24,2026-05-01
+WR_2026_DN_0356,90543,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0356,90543,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0357,90547,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0358,90549,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0359,90551,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0360,90553,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0361,90555,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0362,90557,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0363,90559,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0364,90561,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0365,94055,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0365,94055,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0366,90565,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0366,90565,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0367,90567,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0368,94057,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0368,94057,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0369,90569,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0370,90571,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,25,2026-05-01
+WR_2026_DN_0371,90573,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0372,94059,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0372,94059,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0372,94059,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0373,94061,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0373,94061,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0374,92129,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0374,92129,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0375,90577,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0376,90579,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0377,90581,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0378,90583,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0379,93031,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0380,90587,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0381,92131,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0382,90589,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0383,94063,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0383,94063,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0384,90593,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0385,92133,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0385,92133,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,26,2026-05-01
+WR_2026_DN_0386,90595,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0386,90595,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0387,92135,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0388,94065,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0388,94065,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0389,90599,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0390,92221,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0391,92137,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0392,90603,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0393,90601,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0394,90607,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0395,90609,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0396,90611,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0397,90613,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0398,90615,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0399,90617,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,27,2026-05-01
+WR_2026_DN_0400,90619,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0401,90621,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0402,90623,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0403,92139,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0404,90625,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0405,90627,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0405,90627,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0406,92141,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0407,92143,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0408,90631,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0409,94129,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0409,94129,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0410,90635,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0411,90637,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0412,92145,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0412,92145,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0413,92147,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0414,92149,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,28,2026-05-01
+WR_2026_DN_0415,90641,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0416,90645,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0417,90647,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0418,90649,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0419,90651,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0420,90653,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0421,94067,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0421,94067,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0422,90655,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0423,90657,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0424,92151,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0425,90659,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0426,90661,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0427,90663,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0428,94069,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0428,94069,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,29,2026-05-01
+WR_2026_DN_0429,90667,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0430,93033,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0431,90669,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0432,90671,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0432,90671,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0433,94071,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0433,94071,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0433,94071,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0434,90673,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0435,92153,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0436,92155,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0436,92155,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0437,90675,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0437,90675,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0438,90677,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0439,90679,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0440,90681,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0441,94073,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0441,94073,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0441,94073,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0442,92157,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,30,2026-05-01
+WR_2026_DN_0443,90685,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0444,90687,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0445,90689,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0446,90691,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0447,90693,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0448,90695,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0449,90697,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0450,90699,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0451,90701,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0452,90703,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0453,92159,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0453,92159,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0454,90705,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0454,90705,,,passenger_category,Ladies Special (On Sun General),Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0455,90707,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0456,92161,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0457,93035,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,31,2026-05-01
+WR_2026_DN_0458,90709,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0459,90711,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0460,90713,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0461,94075,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0461,94075,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0462,90715,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0462,90715,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0463,90717,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0464,90719,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0465,90721,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0466,92163,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0467,94119,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0467,94119,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0468,90725,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0469,92165,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0470,90727,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0471,90727A,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0472,90729,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,32,2026-05-01
+WR_2026_DN_0473,90731,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0474,94077,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0474,94077,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0475,90735,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0475,90735,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0476,92167,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0477,90737,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0477,90737,,,passenger_category,Ladies Special,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0478,90739,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0479,92169,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0480,92223,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0481,90743,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0482,90745,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0483,90747,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0484,94079,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0484,94079,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0485,90751,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0486,90753,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0486,90753,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0487,92171,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,33,2026-05-01
+WR_2026_DN_0488,90755,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0489,94081,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0489,94081,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0490,90759,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0490,90759,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0491,90761,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0492,92173,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0492,92173,Virar,VR,empty_rake_movement,ETY TO,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0493,90763,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0494,90765,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0495,94131,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0495,94131,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0496,90769,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0497,92175,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0498,90771,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0499,90773,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0500,90775,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0500,90775,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0501,92177,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0502,90777,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0502,90777,,,passenger_category,Ladies Special,Western Railway,wr_ptt78_dn_2026-05-01.pdf,34,2026-05-01
+WR_2026_DN_0503,90779,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0504,90781,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0505,90783,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0506,94083,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0506,94083,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0506,94083,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0507,90787,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0508,90789,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0509,90791,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0510,90793,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0511,92179,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0511,92179,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0512,90795,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0513,90799,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0513,90799,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0514,90801,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0515,92181,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0516,93207,,,coach_count,15 CAR,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0516,93207,Virar,VR,dahanu_15car_renumbering,Replaces 1-stop Virar boundary placeholder 93037 (12 CAR) in wr_ptt78_dn_2026-05-01.pdf P35 with full 15-car VR-DRD schedule 93207 from wr_ptt78_dahanu_2026-05-01.pdf.,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_DN_0517,90803,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0517,90803,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,35,2026-05-01
+WR_2026_DN_0518,94085,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0518,94085,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0519,92183,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0519,92183,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0520,90807,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0521,90809,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0522,94087,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0522,94087,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0523,90813,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0523,90813,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0524,94141,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0524,94141,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0525,90817,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0526,90819,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0527,92185,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0528,90821,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0529,90823,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0530,90825,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0531,90827,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0532,90829,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0532,90829,,,passenger_category,Ladies Special (On Sun General),Western Railway,wr_ptt78_dn_2026-05-01.pdf,36,2026-05-01
+WR_2026_DN_0533,94089,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0533,94089,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0534,90831,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0535,90833,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0536,90835,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0537,90837,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0538,92187,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0539,90839,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0540,92189,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0541,92191,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0542,90841,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0543,90843,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0544,90845,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0545,93039,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0546,94091,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0546,94091,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0546,94091,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0547,90849,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,37,2026-05-01
+WR_2026_DN_0548,92225,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0549,90853,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0550,90855,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0551,94121,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0551,94121,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0552,90859,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0553,90861,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0554,90863,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0555,92193,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0555,92193,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0556,90865,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0557,90867,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0558,90869,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0559,90871,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0559,90871,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0560,93041,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0561,92195,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0562,90873,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,38,2026-05-01
+WR_2026_DN_0563,90875,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0564,90877,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0565,94093,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0565,94093,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0566,90879,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0567,90881,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0567,90881,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0568,94133,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0568,94133,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0569,90885,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0570,90887,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0571,90889,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0572,90891,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0573,90893,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0574,92197,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0575,90895,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0576,90897,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0577,90899,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,39,2026-05-01
+WR_2026_DN_0578,90901,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0579,90903,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0580,90905,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0581,90907,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0582,92199,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0583,90909,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0583,90909,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0584,90911,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0584,90911,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0585,94095,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0585,94095,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0586,90913,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0587,90915,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0588,90917,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0589,90919,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0590,90921,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0591,92201,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0592,90923,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,40,2026-05-01
+WR_2026_DN_0593,90925,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0594,90927,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0595,94097,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0595,94097,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0596,90931,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0597,90933,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0598,92203,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0598,92203,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0599,90935,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0600,92205,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0601,90937,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0602,90939,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0603,94143,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0603,94143,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0604,90943,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0605,90945,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0606,90947,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0607,90949,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,41,2026-05-01
+WR_2026_DN_0608,90951,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0609,90953,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0610,94099,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0610,94099,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0611,90955,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0612,90957,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0613,92207,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0614,94101,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0614,94101,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0614,94101,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0615,90959,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0616,90961,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0617,90963,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0618,90965,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0619,90967,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0620,90969,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0621,90971,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0622,90973,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,42,2026-05-01
+WR_2026_DN_0623,94103,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0623,94103,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0624,90977,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0625,90979,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0626,90981,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0627,90983,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0628,90985,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0629,90987,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0629,90987,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0630,90989,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0631,90991,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0632,90993,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0633,90995,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0634,90997,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0634,90997,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0635,90999,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0636,92209,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0637,91001,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,43,2026-05-01
+WR_2026_DN_0638,91003,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0639,92227,,,coach_count,15 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0640,91007,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0641,91009,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0642,91011,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0643,94105,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0643,94105,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0644,91015,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0645,91017,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0646,91019,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0647,91021,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0648,91023,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0649,91025,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0650,91027,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0651,91029,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0652,91031,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,44,2026-05-01
+WR_2026_DN_0653,91033,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0654,91035,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0655,94145,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0655,94145,,,ac_designation,Air Condition,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0656,91039,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0657,91041,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0657,91041,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0658,91043,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0659,91045,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0660,91047,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0661,91049,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0662,91051,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0663,91053,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_DN_0664,91055,,,coach_count,12 CAR,Western Railway,wr_ptt78_dn_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0001,90002,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0002,90004,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0003,90006,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0004,90008,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0004,90008,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0005,90010,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0006,90012,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0007,90014,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0008,90016,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0009,90018,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0010,90020,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0011,90022,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0012,94002,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0012,94002,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0012,94002,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0013,94004,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0013,94004,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0013,94004,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0014,90028,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0015,90030,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0016,90032,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0017,92002,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0018,92228,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0019,90036,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0020,90038,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0021,90040,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0021,90040,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0022,90042,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0023,94110,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0023,94110,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0024,92212,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0025,90048,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0026,90050,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,2,2026-05-01
+WR_2026_UP_0027,90052,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0027,90052,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0028,90054,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0029,90056,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0030,94006,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0030,94006,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0031,92004,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0032,90058,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0033,90060,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0034,92006,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0035,94134,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0035,94134,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0036,92008,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0037,90064,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0037,90064,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0038,94122,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0038,94122,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0039,90068,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,3,2026-05-01
+WR_2026_UP_0040,90070,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0041,90072,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0042,90074,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0043,90076,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0044,90078,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0045,92010,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0046,92012,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0046,92012,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0047,90080,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0048,90082,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0049,90084,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0049,90084,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0050,90086,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0050,90086,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0051,90088,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0052,92014,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,4,2026-05-01
+WR_2026_UP_0053,90090,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0054,90098,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0054,90098,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0055,90100,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0056,90102,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0057,93002,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0058,90104,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0059,90106,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0060,90108,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0061,90110,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0062,90112,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0062,90112,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0063,92016,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0064,94008,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0064,94008,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0065,94010,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0065,94010,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,5,2026-05-01
+WR_2026_UP_0066,90116,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0067,92018,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0067,92018,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0068,90120,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0069,90122,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0070,90124,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0071,90126,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0072,90128,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0073,90130,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0074,90132,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0075,94012,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0075,94012,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0075,94012,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0076,92020,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0077,90138,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0078,90140,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,6,2026-05-01
+WR_2026_UP_0079,92022,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0079,92022,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0080,90142,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0081,90144,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0082,92024,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0083,90146,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0084,90148,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0084,90148,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0085,90150,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0086,90152,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0087,90154,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0087,90154,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0088,94112,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0088,94112,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0089,90158,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0090,90160,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0091,90162,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,7,2026-05-01
+WR_2026_UP_0092,90164,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0093,93004,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0094,90166,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0095,90168,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0095,90168,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0096,92026,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0097,90170,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0098,90172,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0098,90172,,,passenger_category,Ladies Special (On Sun General),Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0099,92230,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0100,90176,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0101,90178,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0102,90180,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0103,90182,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0104,94014,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0104,94014,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,8,2026-05-01
+WR_2026_UP_0105,92028,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0106,94016,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0106,94016,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0107,92030,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0107,92030,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0108,92032,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0109,90186,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0110,90188,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0111,90190,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0112,90192,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0112,90192,Andheri,ADH,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0113,90194,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0114,92034,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0115,92214,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0116,94124,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0116,94124,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0117,90200,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,9,2026-05-01
+WR_2026_UP_0118,90202,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0118,90202,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0119,90204,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0119,90204,Andheri,ADH,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0120,90206,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0121,92210,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0122,90210,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0123,90212,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0124,90214,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0125,92036,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0126,90216,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0127,92038,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0127,92038,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0128,94018,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0128,94018,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0129,92040,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0130,90220,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0130,90220,Andheri,ADH,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,10,2026-05-01
+WR_2026_UP_0131,90222,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0132,90224,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0133,90226,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0134,92042,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0134,92042,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0135,94020,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0135,94020,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0136,90230,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0137,90232,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0138,94022,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0138,94022,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0139,90236,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0139,90236,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0140,90238,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0141,90240,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0142,90242,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0142,90242,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0143,93006,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,11,2026-05-01
+WR_2026_UP_0144,90244,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0145,90246,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0146,90248,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0147,90250,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0147,90250,Andheri,ADH,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0148,92044,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0149,90252,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0150,90254,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0150,90254,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0151,90256,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0152,92046,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0152,92046,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0152,92046,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0153,92048,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0154,90258,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0154,90258,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0155,94136,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0155,94136,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0156,92050,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,12,2026-05-01
+WR_2026_UP_0157,90262,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0158,90264,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0159,93202,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0160,94024,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0160,94024,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0161,90266,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0162,90268,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0163,90270,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0164,90272,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0165,90274,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0165,90274,,,passenger_category,Ladies Special (On Sun General),Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0166,90276,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0166,90276,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0167,92052,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0167,92052,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0168,92232,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0169,90280,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0169,90280,,,passenger_category,Ladies Special,Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0169,90280,Dahisar,DIC,source_time_anomaly,Non-monotonic time printed in source PDF (09:23 after 09:26),Western Railway,wr_ptt78_up_2026-05-01.pdf,13,2026-05-01
+WR_2026_UP_0170,90282,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0170,90282,Andheri,ADH,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0171,90284,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0172,90286,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0173,90288,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0174,90290,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0175,92054,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0176,94026,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0176,94026,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0177,92056,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0177,92056,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0178,90292,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0179,90294,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0180,90296,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0181,92058,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0182,94028,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0182,94028,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,14,2026-05-01
+WR_2026_UP_0183,90300,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0183,90300,Andheri,ADH,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0184,90302,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0185,92216,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0186,92060,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0187,90306,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0188,90308,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0189,90310,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0190,92062,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0191,90312,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0192,94030,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0192,94030,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0192,94030,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0193,90316,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0194,94126,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0194,94126,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0195,92064,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,15,2026-05-01
+WR_2026_UP_0196,90320,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0197,90322,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0198,90324,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0199,90326,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0199,90326,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0200,90328,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0201,92066,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0202,92068,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0203,90330,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0204,90332,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0205,90334,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0206,94032,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0206,94032,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0207,90338,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0208,90340,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,16,2026-05-01
+WR_2026_UP_0209,90342,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0209,90342,,,passenger_category,Ladies Special (On Sun General),Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0210,93010,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0211,90344,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0212,90346,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0213,92070,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0213,92070,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0214,90348,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0215,90350,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0216,90352,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0217,90356,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0218,90358,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0219,92072,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0220,94114,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0220,94114,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0221,92074,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0221,92074,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,17,2026-05-01
+WR_2026_UP_0222,90362,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0223,90364,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0224,90366,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0224,90366,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0225,90368,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0226,94138,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0226,94138,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0227,92076,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0228,90372,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0229,90374,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0230,94034,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0230,94034,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0231,90376,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0232,90378,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0233,90380,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0234,90382,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,18,2026-05-01
+WR_2026_UP_0235,90384,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0235,90384,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0236,90386,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0237,90388,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0238,90390,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0239,92078,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0240,92080,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0240,92080,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0240,92080,Bandra,BA,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0241,90394,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0242,90396,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0243,93012,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0244,90398,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0244,90398,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0245,94036,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0245,94036,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0246,90402,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0247,92082,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,19,2026-05-01
+WR_2026_UP_0248,94038,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0248,94038,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0249,90404,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0250,92084,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0251,94040,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0251,94040,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0251,94040,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0252,94042,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0252,94042,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0252,94042,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0253,90408,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0254,90410,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0255,90412,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0256,92086,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0257,90414,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0258,90416,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0259,92088,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0259,92088,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0260,90418,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,20,2026-05-01
+WR_2026_UP_0261,90420,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0262,90420A,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0263,90422,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0264,90424,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0265,92090,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0266,93014,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0267,90426,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0268,90428,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0269,94044,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0269,94044,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0270,90430,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0271,92092,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0272,90432,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0273,90436,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,21,2026-05-01
+WR_2026_UP_0274,92094,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0275,90438,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0276,92096,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0276,92096,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0277,93016,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0278,90440,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0279,90444A,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0280,90442,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0280,90442,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0281,90444,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0282,90446,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0283,90448,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0284,90450,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0285,90452,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0285,90452,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0286,92234,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,22,2026-05-01
+WR_2026_UP_0287,92098,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0287,92098,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0288,90456,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0289,92100,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0290,92218,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0290,92218,,,duplicate_train_header,Train number 92218 appears on multiple columns in wr_ptt78_up_2026-05-01.pdf (Page 23); disambiguated via train_id WR_2026_UP_0290.,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0291,90460,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0292,90462,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0293,94046,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0293,94046,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0293,94046,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0294,90466,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0295,94116,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0295,94116,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0296,90470,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0297,90472,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0298,92102,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0299,93018,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,23,2026-05-01
+WR_2026_UP_0300,90474,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0300,90474,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0301,90476,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0302,90478,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0303,90480,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0304,90482,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0305,90484,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0306,90486,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0307,94048,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0307,94048,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0308,90490,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0309,90492,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0310,90494,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0310,90494,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0311,90496,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0312,90498,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,24,2026-05-01
+WR_2026_UP_0313,90500,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0313,90500,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0314,92104,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0315,90502,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0316,90504,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0317,92106,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0318,90506,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0319,90508,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0319,90508,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0320,92108,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0321,92110,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0321,92110,Borivali,BVI,passing_non_stop,Passing,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0322,94050,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0322,94050,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0323,90510,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0324,94052,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0324,94052,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0324,94052,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0325,90512,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,25,2026-05-01
+WR_2026_UP_0326,90514,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0327,90516,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0328,92112,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0328,92112,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0329,90520,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0330,90522,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0331,90524,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0332,90526,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0333,94054,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0333,94054,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0334,90532,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0335,92114,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0336,93020,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0337,90534,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0337,90534,Prabhadevi,PBHD,source_parse_anomaly,0.6715 (unformatted Excel serial value printed in official PDF; omitted from stop_times),Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0337,90534,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0338,90536,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,26,2026-05-01
+WR_2026_UP_0339,90536A,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0340,92116,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0341,92118,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0341,92118,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0342,90538,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0343,93022,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0344,90540,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0345,94056,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0345,94056,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0346,90546,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0347,94058,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0347,94058,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0348,90550,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0349,92120,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0349,92120,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0350,90552,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0351,90554,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,27,2026-05-01
+WR_2026_UP_0352,92218,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0352,92218,,,duplicate_train_header,Train number 92218 appears on multiple columns in wr_ptt78_up_2026-05-01.pdf (Page 28); disambiguated via train_id WR_2026_UP_0352.,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0353,90558,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0353,90558,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0354,90560,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0355,90562,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0356,90564,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0357,93204,,,coach_count,15 CAR,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0357,93204,Virar,VR,dahanu_15car_renumbering,Replaces 1-stop Virar boundary placeholder 93024 (12 CAR) in wr_ptt78_up_2026-05-01.pdf P28 with full 15-car VR-DRD schedule 93204 from wr_ptt78_dahanu_2026-05-01.pdf.,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0358,90566,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0358,90566,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0359,90568,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0360,92122,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0361,90570,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0362,90572,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0363,90574,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0364,92124,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,28,2026-05-01
+WR_2026_UP_0365,90576,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0366,90578,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0367,92126,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0368,92128,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0369,90580,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0370,90582,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0371,92130,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0372,90586,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0373,90588,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0374,94060,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0374,94060,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0375,90592,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0376,90594,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0377,90596,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,29,2026-05-01
+WR_2026_UP_0378,92132,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0378,92132,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0379,90598,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0380,94062,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0380,94062,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0381,90600,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0382,90602,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0382,90602,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0383,93026,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0384,92134,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0385,90606,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0386,90608,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0387,90610,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0387,90610,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0388,90612,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0389,94064,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0389,94064,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0389,94064,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0390,90614,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,30,2026-05-01
+WR_2026_UP_0391,90616,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0392,90618,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0393,90620,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0394,92136,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0395,90622,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0396,90624,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0397,90626,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0398,90628,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0399,94118,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0399,94118,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0400,94066,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0400,94066,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0400,94066,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0401,90634,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0402,90636,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0403,90638,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,31,2026-05-01
+WR_2026_UP_0404,92138,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0405,92140,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0405,92140,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0406,90640,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0407,90642,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0408,90644,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0409,90646,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0410,92142,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0411,90648,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0412,90650,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0412,90650,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0413,90652,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0414,90654,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0415,90656,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0416,90658,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,32,2026-05-01
+WR_2026_UP_0417,90660,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0418,90662,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0419,94068,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0419,94068,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0420,90664,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0421,90666,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0422,94070,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0422,94070,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0423,90672,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0424,90674,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0425,90676,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0426,94072,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0426,94072,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0427,90680,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0428,90682,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0429,92144,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,33,2026-05-01
+WR_2026_UP_0430,93028,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0431,90684,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0432,90686,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0433,92220,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0434,90690,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0435,92146,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0435,92146,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0436,90692,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0436,90692,,,service_days_restriction,NOT ON SUN & HOLIDAY,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0437,90694,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0438,94074,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0438,94074,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0439,94076,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0439,94076,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0440,94128,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0440,94128,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0441,90702,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0442,92148,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,34,2026-05-01
+WR_2026_UP_0443,90704,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0443,90704,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0444,94078,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0444,94078,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0445,90708,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0445,90708,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0446,90710,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0447,90714,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0448,90716,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0449,92150,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0450,90718,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0451,90720,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0452,90726,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0453,93030,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0454,92152,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0454,92152,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0455,90728,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,35,2026-05-01
+WR_2026_UP_0456,90730,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0457,90732,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0458,90734,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0459,90736,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0460,90738,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0461,92154,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0462,90740,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0462,90740,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0463,92156,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0464,90742,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0465,94080,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0465,94080,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0465,94080,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0466,90746,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0466,90746,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0467,90748,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0468,90750,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,36,2026-05-01
+WR_2026_UP_0469,90752,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0470,90754,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0471,92158,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0472,90756,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0473,90758,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0474,92160,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0475,90760,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0476,90762,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0477,90764,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0478,90766,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0479,92162,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0480,94140,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0480,94140,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0481,90770,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,37,2026-05-01
+WR_2026_UP_0482,90772,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0483,90774,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0484,92164,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0484,92164,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0485,92166,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0486,90776,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0487,92168,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0488,90778,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0489,90780,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0490,94082,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0490,94082,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0491,90782,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0492,92170,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0493,94084,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0493,94084,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,38,2026-05-01
+WR_2026_UP_0494,93206,,,coach_count,15 CAR,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0494,93206,Virar,VR,dahanu_15car_renumbering,Replaces 1-stop Virar boundary placeholder 93032 (12 CAR) in wr_ptt78_up_2026-05-01.pdf P38 with full 15-car VR-DRD schedule 93206 from wr_ptt78_dahanu_2026-05-01.pdf.,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0495,94120,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0495,94120,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0496,90788,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0497,90790,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0498,90792,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0499,90794,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0500,90796,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0500,90796,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0501,94086,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0501,94086,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0501,94086,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0502,94088,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0502,94088,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0503,92222,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0504,90804,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0505,90806,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0506,90808,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0507,90810,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0507,90810,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,39,2026-05-01
+WR_2026_UP_0508,92172,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0509,90812,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0510,90814,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0511,92174,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0511,92174,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0512,90816,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0513,90818,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0514,90820,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0515,90822,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0516,90826,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0517,93034,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0518,94090,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0518,94090,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0519,92176,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0520,90828,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0520,90828,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,40,2026-05-01
+WR_2026_UP_0521,90830,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0522,90832,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0523,90834,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0524,90836,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0524,90836,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0525,90838,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0526,90840,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0527,90842,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0528,92178,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0529,90844,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0530,90846,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0531,90848,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0531,90848,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0532,90850,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0533,90852,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,41,2026-05-01
+WR_2026_UP_0534,92180,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0535,92182,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0535,92182,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0536,90856,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0537,90858,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0538,90860,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0538,90860,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0539,90862,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0540,90864,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0541,90866,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0542,90868,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0543,94142,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0543,94142,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0544,94092,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0544,94092,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0545,90872,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0546,90874,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,42,2026-05-01
+WR_2026_UP_0547,92184,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0548,90878,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0549,90880,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0550,90882,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0551,94130,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0551,94130,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0552,90886,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0552,90886,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0553,94094,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0553,94094,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0554,93036,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0555,94096,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0555,94096,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0556,90892,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0557,90894,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0558,90896,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0559,90898,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,43,2026-05-01
+WR_2026_UP_0560,90900,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0561,90902,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0562,92186,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0563,92188,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0564,90904,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0565,94098,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0565,94098,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0565,94098,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0566,90908,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0567,90910,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0568,90912,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0569,90916,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0570,90918,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0570,90918,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0571,92190,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0572,90922,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,44,2026-05-01
+WR_2026_UP_0573,90924,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0574,93038,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0575,94108,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0575,94108,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0576,90926,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0577,90928,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0578,90930,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0578,90930,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0579,90932,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0580,90934,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0581,92192,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0581,92192,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0582,90936,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0583,92194,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0584,90938,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0585,94100,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0585,94100,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,45,2026-05-01
+WR_2026_UP_0586,92196,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0587,90940,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0588,90942,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0589,90944,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0590,90946,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0590,90946,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0591,90948,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0592,94102,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0592,94102,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0592,94102,,,weekend_coach_substitution,ON SAT & SUN NON AC,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0593,90950,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0594,90952,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0595,92198,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0596,92224,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0597,90956,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0598,90958,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,46,2026-05-01
+WR_2026_UP_0599,92200,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0599,92200,,,service_days_restriction,NOT ON SUN ONLY,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0600,90960,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0601,90962,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0602,90964,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0603,90966,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0604,93040,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0605,90968,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0606,90970,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0607,94132,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0607,94132,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0608,90972,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0609,90974,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0610,90976,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0611,90978,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,47,2026-05-01
+WR_2026_UP_0612,92202,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0613,94144,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0613,94144,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0614,90982,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0615,90984,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0616,92204,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0617,94104,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0617,94104,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0618,90990,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0619,90992,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0620,94106,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0620,94106,,,ac_designation,Air Condition,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0621,90996,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0622,90998,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0623,92206,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,48,2026-05-01
+WR_2026_UP_0624,91000,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0625,91002,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0626,91004,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0627,92208,,,coach_count,15 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0628,91006,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0629,91008,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0630,91010,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0631,91012,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0632,91014,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0633,91016,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0634,91018,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0635,91020,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,49,2026-05-01
+WR_2026_UP_0636,93208,,,coach_count,15 CAR,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0636,93208,Virar,VR,dahanu_15car_renumbering,Replaces 1-stop Virar boundary placeholder 93042 (12 CAR) in wr_ptt78_up_2026-05-01.pdf P49 with full 15-car VR-DRD schedule 93208 from wr_ptt78_dahanu_2026-05-01.pdf.,Western Railway,wr_ptt78_dahanu_2026-05-01.pdf,1,2026-05-01
+WR_2026_UP_0637,91022,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,50,2026-05-01
+WR_2026_UP_0638,91024,,,coach_count,12 CAR,Western Railway,wr_ptt78_up_2026-05-01.pdf,50,2026-05-01

@@ -1,0 +1,597 @@
+train_id,train_number,station_name,station_code,note_type,note_text,source,source_document,source_page,timetable_effective_from
+CR_2026_ML_DN_0020,97003,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_DN_0021,97005,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_DN_0025,95701,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_DN_0028,97009,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0028,97009,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0031,97011,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0033,97013,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 1).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,1,2025-04-16
+CR_2026_ML_DN_0033,97013,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0033,97013,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0033,97013,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0035,95703,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0035,95703,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0044,97019,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0045,96611,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0045,96611,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0049,97305,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_DN_0055,97307,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0060,95705,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0060,95705,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0063,97311,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0064,95003,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0064,95003,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0068,95707,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0071,97031,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0074,95901,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0074,95901,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_DN_0080,97319,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0083,97321,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0086,97603,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0088,95709,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0088,95709,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0089,97039,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0093,97325,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0094,95903,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0095,97041,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0095,97041,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0098,95711,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0098,95711,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0099,96005,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0099,96005,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_DN_0105,95209,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 1).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,1,2025-04-16
+CR_2026_ML_DN_0105,95209,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0105,95209,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0106,97503,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0107,97609,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0109,95305,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0109,95305,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0115,97611,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0119,97333,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0125,97335,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_DN_0126,95907,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0126,95907,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0127,97613,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0130,95307,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0130,95307,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0133,95113,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0133,95113,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0134,96007,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0134,96007,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0136,95713,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0143,97341,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0145,97217,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0145,97217,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0148,95715,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0148,95715,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0149,97343,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0150,97617,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_DN_0153,97345,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_DN_0155,97619,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_DN_0158,97347,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_DN_0160,95221,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_DN_0160,95221,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_DN_0170,96009,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0170,96009,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_DN_0179,95801,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0179,95801,,,service_days_restriction,"NOT ON SAT, SUN & HOLIDAY (marked 'XX')",Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0180,97355,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0183,97357,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0185,97069,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0187,96313,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0187,96313,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0190,95225,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0195,97359,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 2).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,2,2025-04-16
+CR_2026_ML_DN_0195,97359,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0195,97359,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0195,97359,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0196,95717,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0196,95717,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0199,97077,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_DN_0205,95719,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0205,95719,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0207,97361,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0210,97363,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0210,97363,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0213,96317,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0213,96317,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_DN_0228,97367,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0229,95909,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0229,95909,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0236,97097,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0237,97369,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 2).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,2,2025-04-16
+CR_2026_ML_DN_0237,97369,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0237,97369,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0237,97369,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0241,95123,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0241,95123,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0246,97371,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0247,95231,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0247,95231,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_DN_0253,95721,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0253,95721,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0254,95611,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0256,97235,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0256,97235,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0264,97375,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0267,97239,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0267,97239,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0270,97377,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0271,95723,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0271,95723,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_DN_0279,97381,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0281,97383,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 2).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,2,2025-04-16
+CR_2026_ML_DN_0281,97383,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0281,97383,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0281,97383,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0282,97625,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0284,95235,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0284,95235,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0288,95321,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0288,95321,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0295,97389,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0296,95725,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0296,95725,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0301,97391,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0302,95727,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_DN_0303,97627,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0311,97247,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0315,97137,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0316,97395,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0322,95731,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0324,97397,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0326,97143,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0327,95911,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_DN_0329,97251,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0329,97251,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0330,95129,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0330,95129,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0332,97631,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0335,97399,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0336,97149,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0336,97149,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0340,95733,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0340,95733,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0341,97401,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0345,97403,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 3).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,3,2025-04-16
+CR_2026_ML_DN_0345,97403,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0345,97403,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0345,97403,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0347,97633,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0352,97151,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_DN_0354,95913,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0356,97255,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0366,95329,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0366,95329,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0367,95739,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0367,95739,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0374,95331,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0374,95331,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0375,97411,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0376,97413,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_DN_0378,95133,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,1,2026-08-15
+CR_2026_ML_DN_0378,95133,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0382,97163,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0384,97417,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0387,97259,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0391,97419,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0399,97261,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0402,97171,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_DN_0404,96221,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 3).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,3,2025-04-16
+CR_2026_ML_DN_0404,96221,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0404,96221,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0406,97173,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0406,97173,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0409,97175,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0409,97175,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0412,97637,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0414,95741,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0414,95741,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0419,97639,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0422,95743,,,coach_count,15 CAR,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0422,95743,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0425,97185,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0426,97427,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0426,97427,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_DN_0430,97641,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_DN_0437,97643,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_DN_0442,97435,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_DN_0445,97647,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_DN_0447,97649,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_UP_0004,97602,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_UP_0006,97604,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_UP_0016,97310,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_UP_0016,97310,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,1,2024-10-05
+CR_2026_ML_UP_0027,95802,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_UP_0027,95802,,,pdf_merged_column_split,Separated cleanly from adjacent train column missing vertical PDF border on Up Main Line Page 2.,Central Railway,cr_ptt_up_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_UP_0028,97202,,,pdf_merged_column_split,Separated cleanly from adjacent train column missing vertical PDF border on Up Main Line Page 2.,Central Railway,cr_ptt_up_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_UP_0029,95002,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0029,95002,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_UP_0031,97316,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,2,2024-10-05
+CR_2026_ML_UP_0035,95702,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_UP_0039,97318,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_UP_0042,97320,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_UP_0042,97320,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_UP_0045,97014,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,3,2024-10-05
+CR_2026_ML_UP_0047,97016,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0051,95704,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0051,95704,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0056,97020,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0058,97322,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0059,97022,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0059,97022,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,4,2024-10-05
+CR_2026_ML_UP_0063,95904,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0063,95904,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0064,97024,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0066,97324,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0069,97026,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 4).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,4,2025-04-16
+CR_2026_ML_UP_0069,97026,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0069,97026,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0069,97026,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0070,95906,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0072,95306,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0072,95306,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,5,2024-10-05
+CR_2026_ML_UP_0082,97030,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0086,97330,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0087,95712,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0087,95712,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0088,97032,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0090,97608,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0091,95310,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0091,95310,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,6,2024-10-05
+CR_2026_ML_UP_0094,95908,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_UP_0094,95908,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_UP_0099,96616,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_UP_0100,95714,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_UP_0102,95716,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_UP_0108,95206,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,7,2024-10-05
+CR_2026_ML_UP_0109,97338,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0111,96618,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0111,96618,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0113,97504,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0117,97612,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0121,97342,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0123,97344,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,8,2024-10-05
+CR_2026_ML_UP_0125,97040,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_UP_0128,95720,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_UP_0128,95720,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_UP_0134,95724,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_UP_0134,95724,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,9,2024-10-05
+CR_2026_ML_UP_0141,95912,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0141,95912,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0142,97352,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0145,97354,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0147,97046,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0149,97048,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0149,97048,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,10,2024-10-05
+CR_2026_ML_UP_0155,95210,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 4).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,4,2025-04-16
+CR_2026_ML_UP_0155,95210,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0155,95210,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0158,97358,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0161,97360,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0162,95726,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0165,96008,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0165,96008,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0168,96312,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0168,96312,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,11,2024-10-05
+CR_2026_ML_UP_0170,95728,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0170,95728,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0172,97362,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0174,96314,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0174,96314,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0176,97218,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0176,97218,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,12,2024-10-05
+CR_2026_ML_UP_0190,97364,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_UP_0192,95214,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_UP_0192,95214,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_UP_0193,96010,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0193,96010,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,13,2024-10-05
+CR_2026_ML_UP_0199,95124,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0199,95124,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0201,97366,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 5).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,5,2025-04-16
+CR_2026_ML_UP_0201,97366,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0201,97366,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0201,97366,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0208,95730,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0208,95730,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0212,97076,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0213,97368,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,14,2024-10-05
+CR_2026_ML_UP_0216,95732,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_UP_0216,95732,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_UP_0218,95218,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_UP_0220,97370,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_UP_0220,97370,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_UP_0228,97084,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,15,2024-10-05
+CR_2026_ML_UP_0229,95914,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0229,95914,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0230,96324,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0230,96324,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0232,96012,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0232,96012,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0238,97374,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0241,95008,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0241,95008,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0243,97376,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,16,2024-10-05
+CR_2026_ML_UP_0245,97614,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0247,95324,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0247,95324,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0248,97378,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 5).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,5,2025-04-16
+CR_2026_ML_UP_0248,97378,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0248,97378,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0248,97378,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0251,97616,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,17,2024-10-05
+CR_2026_ML_UP_0259,97618,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_UP_0262,97382,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_UP_0271,97104,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_UP_0273,95734,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_UP_0273,95734,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,18,2024-10-05
+CR_2026_ML_UP_0279,97620,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,19,2024-10-05
+CR_2026_ML_UP_0283,97388,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,19,2024-10-05
+CR_2026_ML_UP_0285,97390,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,19,2024-10-05
+CR_2026_ML_UP_0287,97392,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,19,2024-10-05
+CR_2026_ML_UP_0288,95610,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,19,2024-10-05
+CR_2026_ML_UP_0289,95230,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0289,95230,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0292,97236,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0292,97236,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0296,97398,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0299,97400,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0300,95738,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0300,95738,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0303,97622,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,20,2024-10-05
+CR_2026_ML_UP_0305,97402,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 6).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,6,2025-04-16
+CR_2026_ML_UP_0305,97402,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0305,97402,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0305,97402,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0310,97240,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0310,97240,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0313,97118,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0318,97408,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,21,2024-10-05
+CR_2026_ML_UP_0320,97410,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0323,95742,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0323,95742,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0324,97626,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0325,95134,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0325,95134,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0332,95236,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0332,95236,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0333,97414,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,22,2024-10-05
+CR_2026_ML_UP_0335,95336,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,23,2024-10-05
+CR_2026_ML_UP_0335,95336,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,23,2024-10-05
+CR_2026_ML_UP_0337,97416,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,23,2024-10-05
+CR_2026_ML_UP_0341,97628,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,23,2024-10-05
+CR_2026_ML_UP_0342,97418,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,23,2024-10-05
+CR_2026_ML_UP_0350,97420,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,24,2024-10-05
+CR_2026_ML_UP_0355,97422,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,24,2024-10-05
+CR_2026_ML_UP_0359,97424,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 6).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,6,2025-04-16
+CR_2026_ML_UP_0359,97424,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,24,2024-10-05
+CR_2026_ML_UP_0359,97424,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,24,2024-10-05
+CR_2026_ML_UP_0359,97424,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,24,2024-10-05
+CR_2026_ML_UP_0367,97252,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0367,97252,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0368,97148,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0372,97152,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0372,97152,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0375,97154,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0375,97154,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0378,95746,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0378,95746,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,25,2024-10-05
+CR_2026_ML_UP_0379,97428,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0381,97256,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0384,95342,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0384,95342,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0385,97158,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0390,97430,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0392,95344,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0392,95344,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,26,2024-10-05
+CR_2026_ML_UP_0396,97432,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,27,2024-10-05
+CR_2026_ML_UP_0399,95142,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0399,95142,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,27,2024-10-05
+CR_2026_ML_UP_0402,97630,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,27,2024-10-05
+CR_2026_ML_UP_0406,97168,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,27,2024-10-05
+CR_2026_ML_UP_0410,97260,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,28,2024-10-05
+CR_2026_ML_UP_0415,97262,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,28,2024-10-05
+CR_2026_ML_UP_0419,95146,,,coach_count_15car_crossref,15 CAR formation per official cr_ptt_main_15car_2026-08-15.pdf (w.e.f. 2026-08-15).,Central Railway,cr_ptt_main_15car_2026-08-15.pdf,2,2026-08-15
+CR_2026_ML_UP_0419,95146,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,28,2024-10-05
+CR_2026_ML_UP_0426,97176,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0426,97176,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0427,95748,,,coach_count,15 CAR,Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0427,95748,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0429,97178,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0429,97178,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0432,97180,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0432,97180,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0433,96228,,,ac_upgrade_crossref,Converted to AC EMU per official cr_ptt_ac_main_2025-04-16.pdf (Page 6).,Central Railway,cr_ptt_ac_main_2025-04-16.pdf,6,2025-04-16
+CR_2026_ML_UP_0433,96228,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_ML_UP_0433,96228,,,weekend_coach_substitution,AC# — Runs as Non-AC on Saturday/Sunday/Nominated Holidays,Central Railway,cr_ptt_up_main_2024-10-05.pdf,29,2024-10-05
+CR_2026_HB_DN_0004,98573,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_DN_0010,98009,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_DN_0010,98009,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_DN_0012,98703,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_DN_0020,98021,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,2,2026-05-01
+CR_2026_HB_DN_0023,98025,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,2,2026-05-01
+CR_2026_HB_DN_0031,98035,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,2,2026-05-01
+CR_2026_HB_DN_0037,98039,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_DN_0042,98045,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_DN_0043,98047,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_DN_0046,98309,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_DN_0049,98051,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_DN_0053,98055,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_DN_0055,98313,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_DN_0059,98059,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_DN_0076,98511,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_DN_0080,98513,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_DN_0081,98321,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_DN_0082,98075,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_DN_0088,98323,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_DN_0091,98083,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_DN_0095,98087,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_DN_0097,98519,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_DN_0098,98089,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_DN_0100,98327,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_DN_0108,98523,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,7,2026-05-01
+CR_2026_HB_DN_0119,98105,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,7,2026-05-01
+CR_2026_HB_DN_0121,98107,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,7,2026-05-01
+CR_2026_HB_DN_0124,98111,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_DN_0129,91393,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_DN_0133,98527,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_DN_0135,98119,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_DN_0137,98339,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_DN_0155,98139,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,9,2026-05-01
+CR_2026_HB_DN_0156,91395,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,9,2026-05-01
+CR_2026_HB_DN_0158,98143,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_DN_0161,98343,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_DN_0172,98157,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_DN_0176,98533,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_DN_0178,98853,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_DN_0180,98535,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_DN_0182,98167,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_DN_0184,98347,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_DN_0189,98173,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_DN_0195,98539,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_DN_0197,98181,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_DN_0199,98353,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_DN_0201,98541,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_DN_0205,98759,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_DN_0211,98355,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_DN_0218,98199,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_DN_0219,98201,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_DN_0221,98357,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_DN_0224,98549,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_DN_0226,98205,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_DN_0231,98361,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_DN_0234,98551,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_DN_0239,98553,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_DN_0241,98365,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_DN_0243,98219,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_DN_0244,98221,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_DN_0251,98227,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_DN_0253,98557,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_DN_0254,91491,Borivali,BVI,source_table_layout_override,"Inline station override 'BVI' printed in Kurla row; following terminal time mapped to Borivali [BVI, MSR022] without fabricating intermediate stops.",Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_DN_0259,98559,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_DN_0264,98237,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_DN_0265,98561,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_DN_0266,98239,,,ac_designation,AC EMU,Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_DN_0268,98371,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_DN_0277,98565,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_DN_0283,98569,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,18,2026-05-01
+CR_2026_HB_DN_0289,98571,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_dn_harbour_2026-05-01.pdf,18,2026-05-01
+CR_2026_HB_UP_0004,98502,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_UP_0007,98506,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_UP_0007,98506,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_UP_0016,98512,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,1,2026-05-01
+CR_2026_HB_UP_0019,98514,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,2,2026-05-01
+CR_2026_HB_UP_0030,98710,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,2,2026-05-01
+CR_2026_HB_UP_0031,98312,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,2,2026-05-01
+CR_2026_HB_UP_0035,98520,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_UP_0040,98020,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_UP_0040,98020,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_UP_0042,98522,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_UP_0049,98318,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_UP_0054,98030,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_UP_0058,98034,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_UP_0069,98042,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_UP_0069,98042,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_UP_0073,98604,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_UP_0074,98046,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_UP_0079,98326,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_UP_0082,98534,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_UP_0083,98052,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_UP_0085,98054,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_UP_0089,98330,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_UP_0090,98058,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_UP_0096,98064,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_UP_0101,98068,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,7,2026-05-01
+CR_2026_HB_UP_0102,98540,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,7,2026-05-01
+CR_2026_HB_UP_0114,98338,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_UP_0117,98340,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_UP_0120,91392,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_UP_0121,98084,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_UP_0128,98344,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_UP_0129,98092,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,8,2026-05-01
+CR_2026_HB_UP_0134,98096,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,9,2026-05-01
+CR_2026_HB_UP_0148,91394,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_UP_0150,98112,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_UP_0153,98114,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_UP_0156,98118,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,10,2026-05-01
+CR_2026_HB_UP_0164,98356,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_UP_0167,98128,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_UP_0172,98544,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_UP_0174,98136,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_UP_0176,98546,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,11,2026-05-01
+CR_2026_HB_UP_0181,98548,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_UP_0189,98552,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_UP_0190,98856,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_UP_0191,98360,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_UP_0192,98152,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,12,2026-05-01
+CR_2026_HB_UP_0198,98156,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_UP_0200,98558,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_UP_0204,98560,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_UP_0211,98166,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_UP_0216,98366,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_UP_0219,98566,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_UP_0222,98174,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_UP_0225,98568,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_UP_0229,98180,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_UP_0230,98766,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_UP_0233,98372,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_UP_0235,98184,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_UP_0242,98374,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_UP_0249,98574,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_UP_0252,98376,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_UP_0255,98576,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_UP_0258,98204,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_UP_0260,98380,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_UP_0261,98578,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_UP_0264,98208,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_UP_0272,98384,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,17,2026-05-01
+CR_2026_HB_UP_0278,98224,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,18,2026-05-01
+CR_2026_HB_UP_0284,98230,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,18,2026-05-01
+CR_2026_HB_UP_0292,98240,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,19,2026-05-01
+CR_2026_HB_UP_0294,98242,,,ac_designation,AC EMU,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf,19,2026-05-01
+CR_2026_HB_TH_0001,98901,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P3) and Down Harbour (P2) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,3,2026-05-01
+CR_2026_HB_TH_0002,98902,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P4) and Down Harbour (P3) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_TH_0003,98903,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P4) and Down Harbour (P3) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_TH_0004,98904,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P5) and Down Harbour (P5) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,5,2026-05-01
+CR_2026_HB_TH_0005,98905,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P4) and Down Harbour (P4) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,4,2026-05-01
+CR_2026_HB_TH_0006,98906,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P6) and Down Harbour (P6) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,6,2026-05-01
+CR_2026_HB_TH_0007,98907,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P7) and Down Harbour (P7) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,7,2026-05-01
+CR_2026_HB_TH_0008,98908,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P9) and Down Harbour (P8) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,9,2026-05-01
+CR_2026_HB_TH_0009,98909,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P13) and Down Harbour (P12) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_TH_0010,98910,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P14) and Down Harbour (P14) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_TH_0011,98911,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P13) and Down Harbour (P13) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,13,2026-05-01
+CR_2026_HB_TH_0012,98912,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P15) and Down Harbour (P14) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_TH_0013,98913,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P14) and Down Harbour (P13) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,14,2026-05-01
+CR_2026_HB_TH_0014,98914,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P16) and Down Harbour (P15) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_TH_0015,98915,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P15) and Down Harbour (P14) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,15,2026-05-01
+CR_2026_HB_TH_0016,98916,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P16) and Down Harbour (P16) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_TH_0017,98917,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P16) and Down Harbour (P15) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,16,2026-05-01
+CR_2026_HB_TH_0018,98918,Vadala Road,VDLR,harbour_vadala_through_merge,Merged official Panvel<->Goregaon through-service across Up Harbour (P18) and Down Harbour (P17) at Vadala Road reversal.,Central Railway,cr_ptt_up_harbour_2026-05-01.pdf; cr_ptt_dn_harbour_2026-05-01.pdf,18,2026-05-01
+CR_2026_THB_DN_0010,99205,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,1,2024-01-13
+CR_2026_THB_DN_0019,99417,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,1,2024-01-13
+CR_2026_THB_DN_0024,99011,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,2,2024-01-13
+CR_2026_THB_DN_0028,99425,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,2,2024-01-13
+CR_2026_THB_DN_0030,99219,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,2,2024-01-13
+CR_2026_THB_DN_0032,99015,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,2,2024-01-13
+CR_2026_THB_DN_0034,99429,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,2,2024-01-13
+CR_2026_THB_DN_0040,99019,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,3,2024-01-13
+CR_2026_THB_DN_0086,99249,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,5,2024-01-13
+CR_2026_THB_DN_0095,99487,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,5,2024-01-13
+CR_2026_THB_DN_0096,99255,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,6,2024-01-13
+CR_2026_THB_DN_0097,99049,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,6,2024-01-13
+CR_2026_THB_DN_0106,99053,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,6,2024-01-13
+CR_2026_THB_DN_0122,99065,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,7,2024-01-13
+CR_2026_THB_UP_0007,99008,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,8,2024-01-13
+CR_2026_THB_UP_0016,99206,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,8,2024-01-13
+CR_2026_THB_UP_0025,99420,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,9,2024-01-13
+CR_2026_THB_UP_0027,99422,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,9,2024-01-13
+CR_2026_THB_UP_0032,99024,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,9,2024-01-13
+CR_2026_THB_UP_0037,99220,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,9,2024-01-13
+CR_2026_THB_UP_0083,99048,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,12,2024-01-13
+CR_2026_THB_UP_0089,99482,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,12,2024-01-13
+CR_2026_THB_UP_0093,99250,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,12,2024-01-13
+CR_2026_THB_UP_0094,99054,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,12,2024-01-13
+CR_2026_THB_UP_0098,99488,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,13,2024-01-13
+CR_2026_THB_UP_0099,99058,,,ladies_coach_reservation,3 coaches reserved for Ladies Only (marked '$'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,13,2024-01-13
+CR_2026_THB_UP_0103,99256,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,13,2024-01-13
+CR_2026_THB_UP_0120,99068,,,service_days_restriction,NOT ON SUN & HOLIDAY (marked 'X'),Central Railway,cr_ptt_trans_harbour_2024-01-13.pdf,14,2024-01-13
